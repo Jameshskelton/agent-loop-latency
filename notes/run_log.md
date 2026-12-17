@@ -394,3 +394,4 @@ Decision needed: M1 reasoning_effort low → medium (pinned value; owner decisio
   - A full rerun of `python -m scripts.analyze` gives byte-identical `analysis.json` and `analysis.txt`.
   - No public IP remains in `data/main`.
 - Owner decision (2026-12-17, "Yes, amend commit"): `data/recordings/W2/` stores full tool results, including fetched docs page text. It's now gitignored and removed from the initial commit by amending, before any push. The analysis and charts don't read recordings. A search for snippets from 429 docs pages found that text in no other tracked file.
+- 2026-12-17: owner asked for a new public repo. Created https://github.com/Jameshskelton/agent-loop-latency and pushed `main` at 39d2e8b (893 files). Checked that no gitignored path, including internal/, W2 recordings, Droplet archives and logs, the corpus docs and verification notes, is on GitHub.

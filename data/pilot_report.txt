@@ -1,0 +1,124 @@
+## 1. Mode A per cell (colocated, R=1)
+
+wl  cell            n  pass turns_med  t_med_s  t_p95_s    cv ttft_med ttft_p95 inval/turn max_turns  $/task Mtok_in/task
+W3  M1:cache_off   10 10/10       4.0      6.7     10.8  0.41      442      684      0.000         0  0.0005        0.002
+W3  M1:cache_on    10 10/10       4.0      6.4     11.1  0.41      398      939      0.000         0  0.0005        0.002
+W3  M2:cache_on    10 10/10       3.5      5.5      7.3  0.31      677      894      0.000         0  0.0042        0.003
+W2  M1:cache_off    5  5/5        5.0     17.2     33.4  0.50      635     1326      0.000         0  0.0043        0.035
+W2  M1:cache_on     5  5/5        3.0     13.3     21.2  0.38      531      704      0.000         0  0.0021        0.015
+W2  M2:cache_on     5  5/5        2.0      5.8      6.1  0.16      872     1542      0.000         0  0.0109        0.006
+W1  M1:cache_off   10  6/10      38.5    256.3    408.5  0.42      772     1222      0.125         1  0.0423        0.311
+W1  M1:cache_on    10  4/10      43.5    304.3    507.6  0.44      445      774      0.212         2  0.0481        0.342
+W1  M2:cache_on    10  6/10      28.0    110.8    173.0  0.31      818     1648      0.000         0  0.1477        0.358
+
+cv = stdev/mean of task time across tasks (between-task spread, not run-to-run noise: R=1).
+
+## 2. Errors
+
+W3 mode A: 110 turns, 0 turn-level API/harness errors 
+W3 mode B: 152 turns, 0 turn-level API/harness errors 
+W2 mode A: 52 turns, 0 turn-level API/harness errors 
+W2 mode B: 68 turns, 0 turn-level API/harness errors 
+W1 mode A: 1060 turns, 0 turn-level API/harness errors 
+W1 mode B: 972 turns, 0 turn-level API/harness errors 
+W1 task-level logged errors (model tool-call errors + stop reasons), top: [('search:unknown_tool', 67), ('edit_file:missing_args:new_text', 29), ('list_dir:path_outside_repo', 24), ('run_command:malformed_json', 6), ('run_command:bad_arg_type:cmd', 4), ('max_turns', 3)]
+
+## 3. Mode B replays: divergence and gaps
+
+matches_recording = the replayed turn's response made the same tool calls as the recording. Divergence does
+not affect the replay (the recorded history is sent regardless) but it means the replay's generation_ms
+measures a different output from the one recorded.
+
+W3 M1:cache_off  replays=10 turns=  38 match=89.5% errors=0 max_gap=0.26s gap_flagged=0
+W3 M1:cache_on   replays=10 turns=  38 match=94.7% errors=0 max_gap=0.13s gap_flagged=0
+W3 M2:cache_off  replays=10 turns=  38 match=65.8% errors=0 max_gap=0.10s gap_flagged=0
+W3 M2:cache_on   replays=10 turns=  38 match=65.8% errors=0 max_gap=0.42s gap_flagged=0
+W2 M1:cache_off  replays= 5 turns=  17 match=47.1% errors=0 max_gap=0.27s gap_flagged=0
+W2 M1:cache_on   replays= 5 turns=  17 match=58.8% errors=0 max_gap=0.47s gap_flagged=0
+W2 M2:cache_off  replays= 5 turns=  17 match=11.8% errors=0 max_gap=0.08s gap_flagged=0
+W2 M2:cache_on   replays= 5 turns=  17 match=11.8% errors=0 max_gap=0.15s gap_flagged=0
+W1 M1:cache_off  replays=10 turns=  80 match=67.5% errors=0 max_gap=0.72s gap_flagged=0
+W1 M1:cache_on   replays=10 turns= 406 match=48.8% errors=0 max_gap=1.86s gap_flagged=0
+W1 M2:cache_off  replays=10 turns=  80 match=23.8% errors=0 max_gap=0.32s gap_flagged=0
+W1 M2:cache_on   replays=10 turns= 406 match=16.0% errors=0 max_gap=0.74s gap_flagged=0
+
+## 4. W1 turn coverage (Mode A)
+
+M1:cache_off  n=10  reach t10: 10  reach t30: 6  turns: [25, 26, 28, 29, 37, 40, 42, 48, 50, 50]
+M1:cache_on   n=10  reach t10: 10  reach t30: 8  turns: [26, 26, 36, 36, 41, 46, 46, 49, 50, 50]
+M2:cache_on   n=10  reach t10: 10  reach t30: 5  turns: [18, 19, 21, 23, 26, 30, 30, 32, 37, 43]
+
+## 5. TTFT vs prompt tokens (Mode B). Linear fit ttft = a + b * prompt_tokens
+
+W3 M1:cache_off  n_turns=  38 a=    434 ms  b=  56.07 ms/1k tok  R2= 0.01  prompt_tok max=   975  cached_share=0.0%
+W3 M1:cache_on   n_turns=  38 a=    507 ms  b= -87.18 ms/1k tok  R2= 0.01  prompt_tok max=   975  cached_share=63.2%
+W3 M2:cache_off  n_turns=  38 a=    992 ms  b=-267.97 ms/1k tok  R2= 0.05  prompt_tok max=  1408  cached_share=0.0%
+W3 M2:cache_on   n_turns=  38 a=    965 ms  b=-266.98 ms/1k tok  R2= 0.05  prompt_tok max=  1408  cached_share=63.8%
+W2 M1:cache_off  n_turns=  17 a=    427 ms  b=  35.10 ms/1k tok  R2= 0.64  prompt_tok max= 12105  cached_share=0.0%
+W2 M1:cache_on   n_turns=  17 a=    428 ms  b=  34.32 ms/1k tok  R2= 0.27  prompt_tok max= 12105  cached_share=48.6%
+W2 M2:cache_off  n_turns=  17 a=    634 ms  b=  32.41 ms/1k tok  R2= 0.44  prompt_tok max= 13739  cached_share=0.0%
+W2 M2:cache_on   n_turns=  17 a=    805 ms  b=   7.62 ms/1k tok  R2= 0.04  prompt_tok max= 13739  cached_share=49.2%
+W1 M1:cache_off  n_turns=  80 a=    461 ms  b=  46.01 ms/1k tok  R2= 0.59  prompt_tok max= 17759  cached_share=0.0%
+W1 M1:cache_on   n_turns= 406 a=    478 ms  b=   6.31 ms/1k tok  R2= 0.02  prompt_tok max= 17759  cached_share=95.4%
+W1 M2:cache_off  n_turns=  80 a=    728 ms  b=  19.82 ms/1k tok  R2= 0.18  prompt_tok max= 19438  cached_share=0.0%
+W1 M2:cache_on   n_turns= 406 a=   1276 ms  b= -36.36 ms/1k tok  R2= 0.01  prompt_tok max= 19438  cached_share=95.2%
+
+Sampled-turn check: does the fit from W1 cache_off replays (sampled turns only) predict M1 Mode A
+cache_off TTFT, which has every turn? Error = predicted - observed, per Mode A turn.
+  n=375 Mode A turns: median error 100 ms, median |error| 130 ms, observed median TTFT 772 ms
+  prompt      0-10000 : n=228 median error     83 ms (observed median 622 ms)
+  prompt  10000-20000 : n=147 median error    140 ms (observed median 940 ms)
+
+## 6. Hypothesis indicators (pilot, colocated)
+
+  baseline W1 openai-gpt-oss-120b: connect 3.3 ms, 1-token request 290 ms
+  baseline W1 qwen3.8-max: connect 3.5 ms, 1-token request 366 ms
+  baseline W2 openai-gpt-oss-120b: connect 3.4 ms, 1-token request 305 ms
+  baseline W2 qwen3.8-max: connect 3.4 ms, 1-token request 336 ms
+  baseline W3 openai-gpt-oss-120b: connect 3.5 ms, 1-token request 310 ms
+  baseline W3 qwen3.8-max: connect 3.4 ms, 1-token request 335 ms
+  network_est used below = connect_ms (TCP+TLS). The 1-token request time includes server work, so
+  subtracting it would push server_ttft_est for short prompts near zero (see report notes).
+
+H1 (W1, cache_off replays): share of replay turns where server_ttft_est > generation_ms, by turn index
+  M1: t1:7/10  t2:8/10  t4:4/10  t8:1/10  t12:1/10  t16:0/10  t24:0/10
+  M2: t1:10/10  t2:10/10  t4:10/10  t8:9/10  t12:9/10  t16:9/10  t24:6/10
+
+H2 (W1): cumulative server_ttft_est per task, cache_on replay (measured, every turn) vs cache_off
+  (cache_off estimated at the same turns from the cache_off fit in section 5, because cache_off turns are sampled)
+  M1: cut per task median 38.5% (min 22.8%, max 50.8%, n=10)
+     matched sampled turns (turn>1): n=70, median ttft cache_on 473 ms vs cache_off 668 ms
+  M2: cut per task median 8.2% (min -49.8%, max 21.8%, n=10)
+     matched sampled turns (turn>1): n=70, median ttft cache_on 755 ms vs cache_off 844 ms
+
+H3 (Mode A): share of task_total in tool_exec, per run (median across runs)
+  W3 M1:cache_on   median 7.5% (range 1.7%-11.0%)
+  W3 M1:cache_off  median 7.2% (range 1.7%-11.1%)
+  W3 M2:cache_on   median 8.5% (range 4.3%-16.2%)
+  W2 M1:cache_on   median 5.3% (range 2.0%-6.1%)
+  W2 M1:cache_off  median 4.3% (range 2.9%-5.0%)
+  W2 M2:cache_on   median 14.8% (range 8.7%-22.0%)
+  W1 M1:cache_on   median 2.8% (range 1.6%-4.4%)
+  W1 M1:cache_off  median 3.1% (range 2.1%-4.4%)
+  W1 M2:cache_on   median 7.9% (range 5.6%-10.0%)
+
+H4 (Mode A): median % cut in task time if generation_ms (reasoning+decode) were halved
+  W3 M1:cache_on   median 30.1% (range 25.3%-36.0%)
+  W3 M2:cache_on   median 19.1% (range 12.6%-24.4%)
+  W2 M1:cache_on   median 39.0% (range 34.7%-44.5%)
+  W2 M2:cache_on   median 21.1% (range 15.1%-29.2%)
+  W1 M1:cache_on   median 43.8% (range 38.5%-46.0%)
+  W1 M2:cache_on   median 31.4% (range 27.2%-37.7%)
+
+## 7. p95 precision
+
+  Not estimated. A clustered bootstrap needs the task pool to stand in for the 30 main-run tasks; with
+  5-10 pilot tasks and R=1 the p95 of a resample is almost always the pool maximum, so the interval
+  collapses (an earlier draft printed ±0% for W2). Between-task cv is in section 1.
+
+## 8. Main-run budget from pilot averages [extrapolated]
+
+  W3: $0.86
+  W2: $3.24
+  W1: $29.08
+  TOTAL main run: $33.18  (remote cells priced at the colocated per-task cost)

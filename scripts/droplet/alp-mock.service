@@ -1,0 +1,11 @@
+# RIC1 only. W3 mock API + W2 docs route for both placements (notes/main_run_plan.md section 3).
+# Settings from config/run.yaml W3.mock_api (median 150 ms, sigma 0.5). Firewall admits TCP 8088 from the SFO3 Droplet only.
+[Unit]
+Description=alp mock API and docs service
+After=network-online.target
+[Service]
+WorkingDirectory=/root/alp
+ExecStart=/root/alp/.venv/bin/python -m mock_api_server.server --host 0.0.0.0 --port 8088 --median-ms 150 --sigma 0.5
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target

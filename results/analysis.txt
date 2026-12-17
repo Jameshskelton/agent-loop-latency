@@ -1,0 +1,399 @@
+PHASE 5 ANALYSIS (main run; tests from notes/hypotheses.md)
+bootstrap: 10000 clustered resamples by task_id; 95% CIs
+
+Included Mode A runs (runs/tasks):
+  W1 M1 cache_off colocated          60 / 30
+  W1 M1 cache_on colocated           60 / 30
+  W1 M1 cache_on remote              30 / 30
+  W1 M2 cache_on colocated           60 / 30
+  W1 M2 cache_on remote              30 / 30
+  W2 M1 cache_off colocated          60 / 30
+  W2 M1 cache_on colocated           60 / 30
+  W2 M1 cache_on remote              30 / 30
+  W2 M2 cache_on colocated           60 / 30
+  W2 M2 cache_on remote              30 / 30
+  W3 M1 cache_off colocated          60 / 30
+  W3 M1 cache_on colocated           60 / 30
+  W3 M1 cache_on remote              30 / 30
+  W3 M2 cache_on colocated           60 / 30
+  W3 M2 cache_on remote              30 / 30
+Included Mode B replays: {'W1 M1 cache_off': 30, 'W1 M1 cache_on': 30, 'W1 M2 cache_off': 30, 'W1 M2 cache_on': 30, 'W2 M1 cache_off': 30, 'W2 M1 cache_on': 30, 'W2 M2 cache_off': 30, 'W2 M2 cache_on': 30, 'W3 M1 cache_off': 30, 'W3 M1 cache_on': 30, 'W3 M2 cache_off': 30, 'W3 M2 cache_on': 30}
+Exclusions:
+     1  Mode A W1 M1 cache_off colocated: turn error: empty_stream
+     5  Mode A W1 M1 cache_on colocated: turn error: empty_stream
+     5  Mode A W1 M2 cache_on colocated: turn error: http_error
+     2  Mode B W1 M2 cache_off: replay with turn error
+     2  Mode B W1 M2 cache_on: replay with turn error
+Duplicate task/cell/repeat after exclusion: none
+Drift-flagged runs: {'inference': 176, 'tool': 30, 'of': 720}
+
+H1  W1 cache_off replays: median(server_ttft_est - generation) at sampled turns; test uses 12/16/24 with n>=10
+  M1: fails
+     t 1 n=30      +4.1 ms 
+     t 2 n=30      -2.2 ms 
+     t 4 n=30    -117.0 ms 
+     t 8 n=30   -1181.4 ms 
+     t12 n=30   -4712.7 ms [-11973, -2227]  *test
+     t16 n=30   -3935.5 ms [-9961, -1820]  *test
+     t22 n= 1   -1573.6 ms 
+     t24 n=29   -6508.8 ms [-20668, -2088]  *test
+     t25 n= 1    -865.3 ms 
+     t26 n= 1   -2815.2 ms 
+     t27 n= 1    -580.4 ms 
+     t28 n= 1   -7528.6 ms 
+     t29 n= 1    -648.7 ms 
+     t32 n= 3   -2689.1 ms 
+     t35 n= 1    -479.5 ms 
+     t37 n= 1   -2847.9 ms 
+     t38 n= 1    -906.8 ms 
+     t41 n= 1   -3099.2 ms 
+     t44 n= 1   -1428.2 ms 
+     t49 n= 1    -464.0 ms 
+     t50 n=14   -8130.2 ms 
+  M2: holds
+     t 1 n=30    +553.9 ms 
+     t 2 n=30    +517.8 ms 
+     t 4 n=30    +447.3 ms 
+     t 8 n=30    +628.9 ms 
+     t12 n=30    +576.4 ms [+526, +641]  *test
+     t16 n=30    +486.7 ms [+349, +599]  *test
+     t22 n= 1    +778.2 ms 
+     t24 n=29    +591.6 ms [+291, +713]  *test
+     t25 n= 1    +444.0 ms 
+     t26 n= 1   -3150.9 ms 
+     t27 n= 1    +957.8 ms 
+     t28 n= 1   -3430.7 ms 
+     t29 n= 1   -1916.3 ms 
+     t32 n= 3    -153.9 ms 
+     t35 n= 1    +814.2 ms 
+     t37 n= 1    +635.5 ms 
+     t38 n= 1    +773.6 ms 
+     t41 n= 1    -158.5 ms 
+     t44 n= 1    +254.8 ms 
+     t49 n= 1    -959.3 ms 
+     t50 n=14    +532.0 ms 
+H2  W1 replays, median per-task cut in cumulative server_ttft_est (threshold 25%)
+  M1: holds  median 40.8% [34.9%, 46.2%] n=30 tasks; matched sampled turns 34.0% [30.8%, 36.4%] n=30; fit slope 47.9 ms/1k tok, R2 0.52
+  M2: holds  median 25.4% [22.0%, 29.0%] n=30 tasks; matched sampled turns 19.7% [15.7%, 23.3%] n=30; fit slope 14.8 ms/1k tok, R2 0.00
+H3  W1 (tool_exec + turns x network_est)/task_total, Mode A colocated cache_on (threshold 10%)
+  M1: fails  median 1.7% [1.5%, 2.0%] n=60 runs/30 tasks (tool_exec 1.7%, network 0.03%)
+  M2: holds  median 10.4% [9.8%, 11.4%] n=60 runs/30 tasks (tool_exec 10.3%, network 0.12%)
+H4  0.5 x generation / task_total, Mode A colocated cache_on (threshold <25% in >=2 workloads)
+  M1: fails  W1 45.8% [45.2%, 46.2%] n=60; W2 41.9% [40.7%, 43.1%] n=60; W3 35.5% [33.9%, 37.1%] n=60
+  M2: holds  W1 29.9% [28.8%, 30.9%] n=60; W2 19.9% [18.1%, 22.8%] n=60; W3 15.3% [14.5%, 17.2%] n=60
+H5  (median remote - median colocated task_total) / median colocated turns (threshold >=20 ms in >=2 workloads)
+  M1: holds  W1 +817 ms/turn [-1247, +4746] (n 60/30); W2 +380 ms/turn [-1308, +2388] (n 60/30); W3 +388 ms/turn [+94, +585] (n 60/30)
+  M2: holds  W1 +583 ms/turn [-232, +1147] (n 60/30); W2 +164 ms/turn [-42, +540] (n 60/30); W3 +146 ms/turn [+24, +299] (n 60/30)
+
+RQ1  mean share of task_total (Mode A colocated)
+  cell                     n  med s orchestra network_e server_tt reasoning    decode stream_ta tool_pars tool_netw tool_exec     other
+  W1 M1 cache_on          60  472.4      0.0%      0.0%      5.2%     71.1%     19.6%      2.1%      0.0%      0.0%      1.9%      0.0%
+  W1 M2 cache_on          60  101.2      0.0%      0.1%     25.2%      0.0%     59.6%      4.3%      0.0%      0.1%     10.5%      0.0%
+  W1 M1 cache_off         60  473.9      0.0%      0.0%      8.2%     69.3%     18.7%      2.0%      0.0%      0.0%      1.7%      0.0%
+  W2 M1 cache_on          60   25.8      0.0%      0.1%     10.9%     63.1%     19.8%      2.4%      0.0%      0.1%      3.7%      0.0%
+  W2 M2 cache_on          60    5.4      0.0%      0.2%     38.0%      0.0%     40.9%      3.4%      0.0%      0.7%     16.8%      0.0%
+  W2 M1 cache_off         60   22.0      0.0%      0.1%     12.6%     60.5%     20.3%      2.4%      0.0%      0.1%      4.0%      0.0%
+  W3 M1 cache_on          60   10.3      0.0%      0.1%     20.3%     43.5%     27.7%      3.1%      0.0%      0.0%      5.2%      0.0%
+  W3 M2 cache_on          60    4.6      0.0%      0.3%     51.1%      0.0%     32.7%      5.4%      0.0%      0.0%     10.4%      0.0%
+  W3 M1 cache_off         60   10.5      0.0%      0.1%     21.5%     43.5%     26.3%      3.1%      0.0%      0.0%      5.4%      0.0%
+
+RQ1  W1 share of turn time at turn 1/10/30 (runs reaching the index)
+  W1 M1 cache_on       t 1 n= 60 orchestr=0% network_=0% server_t=40% reasonin=35% decode=18% stream_t=5% tool_par=0% tool_net=0% tool_exe=2%
+  W1 M1 cache_on       t10 n= 60 orchestr=0% network_=0% server_t=13% reasonin=67% decode=12% stream_t=3% tool_par=0% tool_net=0% tool_exe=5%
+  W1 M1 cache_on       t30 n= 51 orchestr=0% network_=0% server_t=9% reasonin=67% decode=18% stream_t=2% tool_par=0% tool_net=0% tool_exe=3%
+  W1 M2 cache_on       t 1 n= 60 orchestr=0% network_=0% server_t=59% reasonin=0% decode=13% stream_t=6% tool_par=0% tool_net=0% tool_exe=21%
+  W1 M2 cache_on       t10 n= 60 orchestr=0% network_=0% server_t=35% reasonin=0% decode=45% stream_t=4% tool_par=0% tool_net=0% tool_exe=15%
+  W1 M2 cache_on       t30 n= 38 orchestr=0% network_=0% server_t=31% reasonin=0% decode=54% stream_t=4% tool_par=0% tool_net=0% tool_exe=11%
+  W1 M1 cache_off      t 1 n= 60 orchestr=0% network_=0% server_t=40% reasonin=34% decode=19% stream_t=5% tool_par=0% tool_net=0% tool_exe=1%
+  W1 M1 cache_off      t10 n= 60 orchestr=0% network_=0% server_t=19% reasonin=64% decode=10% stream_t=2% tool_par=0% tool_net=0% tool_exe=4%
+  W1 M1 cache_off      t30 n= 53 orchestr=0% network_=0% server_t=17% reasonin=59% decode=19% stream_t=2% tool_par=0% tool_net=0% tool_exe=3%
+
+RQ3  median % cut in task time from k=0.5 on each component (Mode A colocated cache_on)
+  W1 M1    n= 60 generation 45.8% [45.2%, 46.2%]  server_ttft_est 2.4% [2.1%, 2.6%]  ttft_total_incl_network 2.4% [2.2%, 2.6%]  tool_exec 0.8% [0.7%, 1.0%]
+  W1 M2    n= 60 generation 29.9% [28.8%, 31.0%]  server_ttft_est 12.5% [12.0%, 13.6%]  ttft_total_incl_network 12.6% [12.0%, 13.7%]  tool_exec 5.2% [4.8%, 5.6%]
+  W2 M1    n= 60 generation 41.9% [40.7%, 43.2%]  server_ttft_est 5.2% [4.3%, 5.8%]  ttft_total_incl_network 5.2% [4.3%, 5.9%]  tool_exec 1.6% [1.4%, 2.0%]
+  W2 M2    n= 60 generation 19.9% [18.1%, 22.8%]  server_ttft_est 18.8% [16.9%, 21.0%]  ttft_total_incl_network 18.9% [17.0%, 21.1%]  tool_exec 7.8% [7.4%, 8.6%]
+  W3 M1    n= 60 generation 35.5% [33.9%, 37.1%]  server_ttft_est 10.2% [9.0%, 11.0%]  ttft_total_incl_network 10.2% [9.0%, 11.0%]  tool_exec 2.4% [2.2%, 2.8%]
+  W3 M2    n= 60 generation 15.3% [14.6%, 17.2%]  server_ttft_est 25.7% [24.5%, 27.4%]  ttft_total_incl_network 25.8% [24.6%, 27.6%]  tool_exec 5.0% [4.5%, 5.6%]
+  observed generation speed: {'M1': {'median_tokens_per_s': 54.8, 'n_turns': 3067}, 'M2': {'median_tokens_per_s': 150.7, 'n_turns': 2430}}
+
+RQ4  remote - colocated, per-turn medians (ms) and task_total
+  W1 M1   ttft +100 [+74, +130]  tool_exec +147 [+142, +152]  network_est +1.6  tool_net +1.6  task +37175 [-57096, +211072]
+  W1 M2   ttft +97 [+80, +122]  tool_exec +157 [+114, +195]  network_est +1.9  tool_net +1.6  task +18950 [-7494, +36215]
+  W2 M1   ttft +108 [+43, +149]  tool_exec +262 [-47, +418]  network_est +1.7  tool_net +12.0  task +1519 [-5513, +9758]
+  W2 M2   ttft +73 [+11, +174]  tool_exec +89 [-91, +409]  network_est +1.7  tool_net -3.2  task +492 [-110, +1517]
+  W3 M1   ttft +89 [+55, +133]  tool_exec +176 [+168, +192]  network_est +1.9  tool_net +84.6  task +1551 [+388, +2302]
+  W3 M2   ttft +72 [+31, +112]  tool_exec +182 [+169, +208]  network_est +1.4  tool_net +84.6  task +582 [+108, +1172]
+
+RQ5  tails
+  W1 M1 cache_on       n=60 p99 turn 68345.0 ms: runs with slow turn 20% vs indep 34%; task p95 obs 1242961.0 vs sim 741354.0; task p99 obs 1381243.0 vs sim 810572.0; P(slow|prev slow) 0.1707
+  W1 M2 cache_on       n=60 p99 turn 13266.0 ms: runs with slow turn 33% vs indep 29%; task p95 obs 145004.0 vs sim 162122.0; task p99 obs 179561.0 vs sim 177572.0; P(slow|prev slow) 0.13
+  W1 M1 cache_off      n=60 p99 turn 69354.0 ms: runs with slow turn 20% vs indep 34%; task p95 obs 1274952.0 vs sim 824508.0; task p99 obs 1563900.0 vs sim 900338.0; P(slow|prev slow) 0.2195
+  W2 M1 cache_on       n=60 p99 turn 23365.0 ms: runs with slow turn 5% vs indep 5%; task p95 obs 86729.0 vs sim 70789.0; task p99 obs 120489.0 vs sim 126428.0; P(slow|prev slow) 0.3333
+  W2 M2 cache_on       n=60 p99 turn 6630.0 ms: runs with slow turn 3% vs indep 3%; task p95 obs 13812.0 vs sim 13149.0; task p99 obs 17543.0 vs sim 19409.0; P(slow|prev slow) 0.25
+  W2 M1 cache_off      n=60 p99 turn 32450.0 ms: runs with slow turn 5% vs indep 4%; task p95 obs 93663.0 vs sim 69330.0; task p99 obs 136974.0 vs sim 117315.0; P(slow|prev slow) 0.3333
+  W3 M1 cache_on       n=60 p99 turn 8354.0 ms: runs with slow turn 3% vs indep 4%; task p95 obs 21854.0 vs sim 19098.0; task p99 obs 33752.0 vs sim 24873.0; P(slow|prev slow) 0.375
+  W3 M2 cache_on       n=60 p99 turn 2901.0 ms: runs with slow turn 5% vs indep 4%; task p95 obs 7205.0 vs sim 7135.0; task p99 obs 7743.0 vs sim 8091.0; P(slow|prev slow) 0.25
+  W3 M1 cache_off      n=60 p99 turn 8911.0 ms: runs with slow turn 2% vs indep 4%; task p95 obs 22319.0 vs sim 19962.0; task p99 obs 33420.0 vs sim 25318.0; P(slow|prev slow) 0.1111
+
+Cost per task (median USD)
+  W1 M1 cache_on       n= 60 $0.0621  cached share 0.9577
+  W1 M1 cache_off      n= 60 $0.0566  cached share 0.0
+  W1 M2 cache_on       n= 60 $0.1888  cached share 0.9484
+  W2 M1 cache_on       n= 60 $0.0027  cached share 0.5435
+  W2 M1 cache_off      n= 60 $0.0023  cached share 0.0
+  W2 M2 cache_on       n= 60 $0.0147  cached share 0.4005
+  W3 M1 cache_on       n= 60 $0.0005  cached share 0.6356
+  W3 M1 cache_off      n= 60 $0.0005  cached share 0.0
+  W3 M2 cache_on       n= 60 $0.0047  cached share 0.6322
+
+Sensitivity
+{
+ "excl_inference_drift_flagged_batches": {
+  "n_runs": 544,
+  "H3": {
+   "M1": 0.0163,
+   "M2": 0.1058
+  },
+  "H3_outcome": {
+   "M1": "fails",
+   "M2": "holds"
+  },
+  "H4": {
+   "M1": {
+    "W1": 0.4611,
+    "W2": 0.4169,
+    "W3": 0.3573
+   },
+   "M2": {
+    "W1": 0.3003,
+    "W2": 0.2012,
+    "W3": 0.1526
+   }
+  },
+  "H4_outcome": {
+   "M1": "fails",
+   "M2": "holds"
+  },
+  "H5": {
+   "M1": {
+    "W1": 326.4,
+    "W2": 585.3,
+    "W3": 247.6
+   },
+   "M2": {
+    "W1": 215.0,
+    "W2": 145.9,
+    "W3": 150.5
+   }
+  },
+  "H5_outcome": {
+   "M1": "holds",
+   "M2": "holds"
+  }
+ },
+ "excl_makeup_runs": {
+  "n_runs": 709,
+  "H3": {
+   "M1": 0.0163,
+   "M2": 0.1068
+  },
+  "H3_outcome": {
+   "M1": "fails",
+   "M2": "holds"
+  },
+  "H4": {
+   "M1": {
+    "W1": 0.4607,
+    "W2": 0.4189,
+    "W3": 0.355
+   },
+   "M2": {
+    "W1": 0.2988,
+    "W2": 0.1991,
+    "W3": 0.1526
+   }
+  },
+  "H4_outcome": {
+   "M1": "fails",
+   "M2": "holds"
+  },
+  "H5": {
+   "M1": {
+    "W1": 761.6,
+    "W2": 379.7,
+    "W3": 387.7
+   },
+   "M2": {
+    "W1": 668.0,
+    "W2": 164.1,
+    "W3": 145.6
+   }
+  },
+  "H5_outcome": {
+   "M1": "holds",
+   "M2": "holds"
+  }
+ },
+ "excl_M2_slot1_effort_none_sent": {
+  "n_runs": 691,
+  "H3": {
+   "M1": 0.0171,
+   "M2": 0.1047
+  },
+  "H3_outcome": {
+   "M1": "fails",
+   "M2": "holds"
+  },
+  "H4": {
+   "M1": {
+    "W1": 0.4577,
+    "W2": 0.4189,
+    "W3": 0.355
+   },
+   "M2": {
+    "W1": 0.2983,
+    "W2": 0.1942,
+    "W3": 0.1526
+   }
+  },
+  "H4_outcome": {
+   "M1": "fails",
+   "M2": "holds"
+  },
+  "H5": {
+   "M1": {
+    "W1": 817.0,
+    "W2": 379.7,
+    "W3": 387.7
+   },
+   "M2": {
+    "W1": 566.4,
+    "W2": 145.9,
+    "W3": 137.6
+   }
+  },
+  "H5_outcome": {
+   "M1": "holds",
+   "M2": "holds"
+  }
+ },
+ "excl_tool_drift_flagged_batches_H3": {
+  "M1": {
+   "median": 0.018,
+   "outcome": "fails",
+   "n_runs": 50
+  },
+  "M2": {
+   "median": 0.104,
+   "outcome": "holds",
+   "n_runs": 50
+  }
+ },
+ "H5_matched_rep1_same_slot": {
+  "M1": {
+   "by_workload": {
+    "W1": 688.3,
+    "W2": 984.0,
+    "W3": 282.8
+   },
+   "outcome": "holds"
+  },
+  "M2": {
+   "by_workload": {
+    "W1": 303.4,
+    "W2": 176.1,
+    "W3": 135.9
+   },
+   "outcome": "holds"
+  }
+ },
+ "excl_late_makeup_replays_and_truncated_recordings": {
+  "n_replays": 340,
+  "H1": {
+   "M1": {
+    "outcome": "fails",
+    "12": -7152.1,
+    "16": -5192.9,
+    "24": -7058.3
+   },
+   "M2": {
+    "outcome": "holds",
+    "12": 576.4,
+    "16": 468.2,
+    "24": 502.0
+   }
+  },
+  "H2": {
+   "M1": {
+    "median_cut": 0.4193,
+    "outcome": "holds",
+    "n_tasks": 26
+   },
+   "M2": {
+    "median_cut": 0.2499,
+    "outcome": "fails",
+    "n_tasks": 24
+   }
+  }
+ },
+ "excl_inference_drift_flagged_replay_batches": {
+  "n_replays": 260,
+  "H1": {
+   "M1": {
+    "outcome": "fails",
+    "12": -2641.1,
+    "16": -2562.0,
+    "24": -7607.8
+   },
+   "M2": {
+    "outcome": "holds",
+    "12": 588.0,
+    "16": 488.0,
+    "24": 566.0
+   }
+  },
+  "H2": {
+   "M1": {
+    "median_cut": 0.4038,
+    "outcome": "holds",
+    "n_tasks": 17
+   },
+   "M2": {
+    "median_cut": 0.2784,
+    "outcome": "holds",
+    "n_tasks": 21
+   }
+  }
+ },
+ "H2_theil_sen_fit": {
+  "M1": {
+   "median_cut": 0.3558,
+   "ci": [
+    0.2933,
+    0.4084
+   ],
+   "outcome": "holds",
+   "fit": {
+    "intercept_ms": 419.5719387415578,
+    "slope_ms_per_token": 0.041859257061789015,
+    "r2": 0.4738170475099681,
+    "n_turns": 238
+   }
+  },
+  "M2": {
+   "median_cut": 0.194,
+   "ci": [
+    0.1551,
+    0.2341
+   ],
+   "outcome": "fails",
+   "fit": {
+    "intercept_ms": 630.0772231733873,
+    "slope_ms_per_token": 0.025453219467062672,
+    "r2": -0.00903455740208936,
+    "n_turns": 238
+   }
+  }
+ }
+}

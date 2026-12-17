@@ -1,0 +1,2222 @@
+{
+ "snapshot_utc": "2026-12-10T21:44:34Z",
+ "source_index": "https://docs.digitalocean.com/llms-index.json",
+ "products": [
+  "Knowledge Bases",
+  "Inference",
+  "Droplets",
+  "Spaces Object Storage",
+  "Volumes Block Storage",
+  "Container Registry"
+ ],
+ "excluded": "/reference/api/ pages",
+ "n_docs": 245,
+ "total_bytes": 1919776,
+ "docs": [
+  {
+   "doc_id": "container-registry",
+   "title": "DigitalOcean Container Registry",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/",
+   "lastmod": "2025-04-17T00:00:00+00:00",
+   "sha256": "9c8f56403a288b8ffd6548b563afd6637af24816a1443ec4d895ca9ea4799e68",
+   "bytes": 5775
+  },
+  {
+   "doc_id": "container-registry--details",
+   "title": "Container Registry Details",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/details/",
+   "lastmod": "2025-04-17T00:00:00+00:00",
+   "sha256": "c18230ce13600049941485c0f639f92ad74184a9c9f192f8a095088335dba1f9",
+   "bytes": 1284
+  },
+  {
+   "doc_id": "container-registry--details--availability",
+   "title": "Container Registry Availability",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/details/availability/",
+   "lastmod": "2026-05-19T00:00:00+00:00",
+   "sha256": "42fb10e91f7ded10287e7135405e4545dc6996c32ac36eb62854c9a7a2ad6e05",
+   "bytes": 899
+  },
+  {
+   "doc_id": "container-registry--details--features",
+   "title": "Container Registry Features",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/details/features/",
+   "lastmod": "2026-08-10T00:00:00+00:00",
+   "sha256": "46bb808b2340c6dcbfef701dfe3107be8209bb184d0cdc3c4159f39b9d936301",
+   "bytes": 3572
+  },
+  {
+   "doc_id": "container-registry--details--limits",
+   "title": "Container Registry Limits",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/details/limits/",
+   "lastmod": "2026-10-05T00:00:00+00:00",
+   "sha256": "41e0af4f62dcdeecebb7de70bc8422c7732d14a8b157127248edcd5fcd13d8ca",
+   "bytes": 2350
+  },
+  {
+   "doc_id": "container-registry--details--pricing",
+   "title": "Container Registry Pricing",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/details/pricing/",
+   "lastmod": "2026-10-26T00:00:00+00:00",
+   "sha256": "3d36de592de5f47714495dd59ad2b886afff2288b851d9f5e626ff45fa875e43",
+   "bytes": 2401
+  },
+  {
+   "doc_id": "container-registry--getting-started",
+   "title": "Getting Started with DigitalOcean Container Registry",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/getting-started/",
+   "lastmod": "2025-04-17T00:00:00+00:00",
+   "sha256": "c6fdab38b6ab1c48736ac0cb88af7d9f9ed728737a50a63872bcf355c986f45a",
+   "bytes": 772
+  },
+  {
+   "doc_id": "container-registry--getting-started--quickstart",
+   "title": "Container Registry Quickstart",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/getting-started/quickstart/",
+   "lastmod": "2026-02-25T00:00:00+00:00",
+   "sha256": "be0009ec642b7e5b1473ca5ac1a0ab83fe7019c33ebc65f8e47eb04062c41d71",
+   "bytes": 9420
+  },
+  {
+   "doc_id": "container-registry--how-to",
+   "title": "Container Registry How-Tos",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/",
+   "lastmod": "2026-08-10T00:00:00+00:00",
+   "sha256": "0328e93c6ab6a39480e0dce12d203c30740f187c8c07aaf615b8529032734332",
+   "bytes": 1879
+  },
+  {
+   "doc_id": "container-registry--how-to--clean-up-container-registry",
+   "title": "How to Free Up Space in Your Container Registry",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/clean-up-container-registry/",
+   "lastmod": "2026-04-07T00:00:00+00:00",
+   "sha256": "6ea41d11adb56f6b1215a6ba2078361f54de2ed9c54b1d9dfb8e0fcb68542f0a",
+   "bytes": 7078
+  },
+  {
+   "doc_id": "container-registry--how-to--create-registry",
+   "title": "How to Create a Container Registry",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/create-registry/",
+   "lastmod": "2026-02-18T00:00:00+00:00",
+   "sha256": "6907eea8d837a0e3d2a88b83f215d626ce1a6f317c495a681f7878717dcc826d",
+   "bytes": 8556
+  },
+  {
+   "doc_id": "container-registry--how-to--enable-push-to-deploy",
+   "title": "Enable Push-to-Deploy on DigitalOcean Kubernetes Using GitHub Actions",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/enable-push-to-deploy/",
+   "lastmod": "2026-03-05T00:00:00+00:00",
+   "sha256": "92848b0dfa63b59124804720ead7f02dd2271e6b84b677a3559b421788ba2194",
+   "bytes": 11375
+  },
+  {
+   "doc_id": "container-registry--how-to--pull-mirror-images",
+   "title": "How to Pull AI Images from DOCR Mirror Registries",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/pull-mirror-images/",
+   "lastmod": "2026-08-10T00:00:00+00:00",
+   "sha256": "eb48ca5215592f76269ce9132a21c0953af113c9ebc511f305639d81bd0b1f39",
+   "bytes": 9531
+  },
+  {
+   "doc_id": "container-registry--how-to--push-soci-images",
+   "title": "How to Push SOCI-Enabled Images to Your Container Registry",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/push-soci-images/",
+   "lastmod": "2026-08-10T00:00:00+00:00",
+   "sha256": "b3d54ab932877222c958c1a26f66786a94f2a506771f1ebce1cce95dcb346134",
+   "bytes": 4802
+  },
+  {
+   "doc_id": "container-registry--how-to--set-up-ci-cd",
+   "title": "How to Use CI/CD Systems with Your Container Registry",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/set-up-ci-cd/",
+   "lastmod": "2026-11-05T00:00:00+00:00",
+   "sha256": "deb1fd88d8b655fb37dd59f43d847a9b0419cf1d304c3368b8c372d0dea3a7cf",
+   "bytes": 3514
+  },
+  {
+   "doc_id": "container-registry--how-to--use-registry-docker-kubernetes",
+   "title": "How to Use Your Private DigitalOcean Container Registry with Docker and Kubernetes",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/how-to/use-registry-docker-kubernetes/",
+   "lastmod": "2026-11-05T00:00:00+00:00",
+   "sha256": "4e7cbbf67550778ac27a87672bb49af4632789e418ddf721c813f8caee9d8166",
+   "bytes": 9338
+  },
+  {
+   "doc_id": "container-registry--reference",
+   "title": "Container Registry Reference",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/reference/",
+   "lastmod": "2026-11-05T00:00:00+00:00",
+   "sha256": "173cd2d0a0c7b0a1a0b17be594650c72c10e6d42bdbae82c52953658a87a04a0",
+   "bytes": 2315
+  },
+  {
+   "doc_id": "container-registry--support",
+   "title": "Container Registry Support",
+   "product": "Container Registry",
+   "url": "https://docs.digitalocean.com/products/container-registry/support/",
+   "lastmod": "2024-03-29T00:00:00+00:00",
+   "sha256": "6792ffb580c726a47e8ad4b5a296575fcd70051f96484905eae62b4a57bdd450",
+   "bytes": 537
+  },
+  {
+   "doc_id": "droplets",
+   "title": "Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/",
+   "lastmod": "2026-04-03T00:00:00+00:00",
+   "sha256": "36254b50587e7e793e1db9f07455348aaba65d6bb3f7b8967b7eace164772430",
+   "bytes": 6019
+  },
+  {
+   "doc_id": "droplets--concepts",
+   "title": "Droplet Concepts",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/concepts/",
+   "lastmod": "2026-04-03T00:00:00+00:00",
+   "sha256": "96c9931d6d80285c602b8dacf1139c5ca3da019a986022d8e908fc9c2b440aab",
+   "bytes": 1855
+  },
+  {
+   "doc_id": "droplets--concepts--autoscale-pools",
+   "title": "Autoscale Pool Concepts",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/concepts/autoscale-pools/",
+   "lastmod": "2026-12-01T00:00:00+00:00",
+   "sha256": "3c2a54149522124963cf6ddde5679eb443a7fe49c1977d785696341b8da39f41",
+   "bytes": 7308
+  },
+  {
+   "doc_id": "droplets--concepts--choosing-a-plan",
+   "title": "Choosing the Right CPU Droplet Plan",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/concepts/choosing-a-plan/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "3dc9c299c0116eefd4fd4112772fcdabe7f0eafc10622f9815ebaae721b65c2b",
+   "bytes": 19368
+  },
+  {
+   "doc_id": "droplets--concepts--downsizing-considerations",
+   "title": "Considerations when Downsizing to a Smaller Droplet",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/concepts/downsizing-considerations/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "5fedec1283eaa8785aa7e7cb3bf3b5687c0ba2209197a375a885b3b525de3c86",
+   "bytes": 3865
+  },
+  {
+   "doc_id": "droplets--concepts--spot-vs-on-demand",
+   "title": "Spot GPU Droplets vs On-Demand GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/concepts/spot-vs-on-demand/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "577b043143655514758d766432b564fffb893f22cd5e79cdb26efa87b9eeb40e",
+   "bytes": 3091
+  },
+  {
+   "doc_id": "droplets--details",
+   "title": "Droplet Details",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/",
+   "lastmod": "2026-03-30T00:00:00+00:00",
+   "sha256": "d872cb57f1f4fe032f9652828a0b7b256b15f6b8ef39465a869e07905588a893",
+   "bytes": 2597
+  },
+  {
+   "doc_id": "droplets--details--availability",
+   "title": "Droplet Availability",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/availability/",
+   "lastmod": "2026-08-25T00:00:00+00:00",
+   "sha256": "e1b64512d8b5b8adc2406f931317256715cbcf206dc6c3b06673d5889defc51f",
+   "bytes": 4154
+  },
+  {
+   "doc_id": "droplets--details--features",
+   "title": "Droplet Features",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/features/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "60b6d62fe2ff02940c2b8df0ebe2419c9e2091c8d737222683f2938566ed0bf0",
+   "bytes": 15601
+  },
+  {
+   "doc_id": "droplets--details--gpu-availability",
+   "title": "GPU Droplet Availability by Region",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/gpu-availability/",
+   "lastmod": "2026-08-10T00:00:00+00:00",
+   "sha256": "6a3d863e4b20ff3388bf18c1fc09a472f9592ae34e24b9afe8428da543f0de53",
+   "bytes": 5486
+  },
+  {
+   "doc_id": "droplets--details--image-deprecation",
+   "title": "Image Deprecation Policy",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/image-deprecation/",
+   "lastmod": "2026-04-03T00:00:00+00:00",
+   "sha256": "48aa60b020b078d052370de983052ce39c51a8bd0601d044481ab56fd9f8de61",
+   "bytes": 4145
+  },
+  {
+   "doc_id": "droplets--details--images",
+   "title": "Linux Images for Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/images/",
+   "lastmod": "2025-06-06T00:00:00+00:00",
+   "sha256": "3cf99afe4912f173127e8bf15f4879bfd06801a52f78389e4285b18adbbd1c24",
+   "bytes": 2460
+  },
+  {
+   "doc_id": "droplets--details--limits",
+   "title": "Droplet Limits",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/limits/",
+   "lastmod": "2026-08-19T00:00:00+00:00",
+   "sha256": "a610d382d2637a36b79c139f561df4dfeb0beabfbea17a78b83a0670570530ce",
+   "bytes": 7059
+  },
+  {
+   "doc_id": "droplets--details--live-migration",
+   "title": "Live Migrations",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/live-migration/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "f217708815bbfbb5c7174115f02b9417a2d0012d30e7c657dd5050a9b17d9af9",
+   "bytes": 4924
+  },
+  {
+   "doc_id": "droplets--details--mirrors",
+   "title": "Package Mirrors",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/mirrors/",
+   "lastmod": "2026-01-29T00:00:00+00:00",
+   "sha256": "6e6d02a6cb971c5f6d2de3edc8e78619abe5a517c22e4e05a13530d3266cf323",
+   "bytes": 3671
+  },
+  {
+   "doc_id": "droplets--details--policies",
+   "title": "Droplet Policies",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/policies/",
+   "lastmod": "2025-06-03T00:00:00+00:00",
+   "sha256": "22ad35b70fff398c08054093a54746bfbda4e0427cf8b728b4ea0a8ddfa84856",
+   "bytes": 2379
+  },
+  {
+   "doc_id": "droplets--details--pricing",
+   "title": "Droplet Pricing",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/pricing/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "655811ff3440cf8628b89a09130c30f67931818292b808d4acecfad67e2a4b20",
+   "bytes": 10217
+  },
+  {
+   "doc_id": "droplets--details--private-droplets",
+   "title": "Private Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/private-droplets/",
+   "lastmod": "2026-07-22T00:00:00+00:00",
+   "sha256": "3eb9dc6cde2d2b9a57c5a04d19fa8639f33b13de48e35618bd421e58fe011985",
+   "bytes": 10355
+  },
+  {
+   "doc_id": "droplets--details--spot-gpu-capacity",
+   "title": "Spot GPU Droplet Capacity by Datacenter",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/spot-gpu-capacity/",
+   "lastmod": "2026-08-27T00:00:00+00:00",
+   "sha256": "0756c0ffc3e8de0b99f3a45deeb44265606e89624b49a3c270698ad86ac2f142",
+   "bytes": 2701
+  },
+  {
+   "doc_id": "droplets--details--spot-reclaim-notifications",
+   "title": "Spot Reclaim Notifications",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/details/spot-reclaim-notifications/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "ce07dafa0d0e4d01ada27151865e9cf2f70289f1c071b0f8bee654e9a5fd70c0",
+   "bytes": 6828
+  },
+  {
+   "doc_id": "droplets--getting-started",
+   "title": "Getting Started with Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/getting-started/",
+   "lastmod": "2025-04-17T00:00:00+00:00",
+   "sha256": "1ab8d136908ff77527c39297d4e8a79bde159e8fa132a081ad3295ec4dfd0e5f",
+   "bytes": 1182
+  },
+  {
+   "doc_id": "droplets--getting-started--quickstart",
+   "title": "Droplet Quickstart",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/getting-started/quickstart/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "c883d81d0b49b23e0ad3f5aea700bdaafc2e7b772925a0eb396f6dad84f6bda0",
+   "bytes": 5247
+  },
+  {
+   "doc_id": "droplets--getting-started--recommended-droplet-setup",
+   "title": "Set up a Production-Ready Droplet",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/getting-started/recommended-droplet-setup/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "204e6b8ff1227d69846c3eadba91c126d3ae39bda74756ed238b6dc0a401e304",
+   "bytes": 30865
+  },
+  {
+   "doc_id": "droplets--getting-started--recommended-gpu-setup",
+   "title": "Recommended Drivers and Software for GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/getting-started/recommended-gpu-setup/",
+   "lastmod": "2026-12-07T00:00:00+00:00",
+   "sha256": "1bac57a924af2bb83655479fa305d29e350165fffcee4b627692895109b738c8",
+   "bytes": 4693
+  },
+  {
+   "doc_id": "droplets--how-to",
+   "title": "Droplet How-Tos",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/",
+   "lastmod": "2025-04-17T00:00:00+00:00",
+   "sha256": "fb44d1c8bcdcbec8909cdc4b6ac158bfe5da21b7a2b2994ea5cf43dbabc9432b",
+   "bytes": 5438
+  },
+  {
+   "doc_id": "droplets--how-to--access-metadata",
+   "title": "How to Access Information about a Droplet using the Metadata API",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/access-metadata/",
+   "lastmod": "2026-03-30T00:00:00+00:00",
+   "sha256": "079ac0a680a744a97685e6ef7c6015b61029cf855d58e99d3a075f655e901cd0",
+   "bytes": 2568
+  },
+  {
+   "doc_id": "droplets--how-to--add-ssh-keys",
+   "title": "How to Add SSH Keys to New or Existing Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/add-ssh-keys/",
+   "lastmod": "2024-11-22T00:00:00+00:00",
+   "sha256": "4be9620ad1e39713a8986fca3ac341eea23595d083c010ebb51159608cbe5019",
+   "bytes": 3041
+  },
+  {
+   "doc_id": "droplets--how-to--add-ssh-keys--create-with-openssh",
+   "title": "How to Create SSH Keys with OpenSSH on macOS or Linux",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/add-ssh-keys/create-with-openssh/",
+   "lastmod": "2026-04-07T00:00:00+00:00",
+   "sha256": "7869e3a450d275ca6cf15f71531d4bbdbe32b15576956e219213b334dfe1c29b",
+   "bytes": 3605
+  },
+  {
+   "doc_id": "droplets--how-to--add-ssh-keys--create-with-putty",
+   "title": "How to Create SSH Keys with PuTTY on Windows",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/add-ssh-keys/create-with-putty/",
+   "lastmod": "2025-02-21T00:00:00+00:00",
+   "sha256": "8281fe836193abe8201affdf3f80739cb6f1c4e8ae26d8e6a514c9838f3c0014",
+   "bytes": 1879
+  },
+  {
+   "doc_id": "droplets--how-to--add-ssh-keys--to-existing-droplet",
+   "title": "How to Upload an SSH Public Key to an Existing Droplet",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/add-ssh-keys/to-existing-droplet/",
+   "lastmod": "2025-06-19T00:00:00+00:00",
+   "sha256": "04b1d3782d4951778c1cfbd49bed70d45e1ba2b9c8ac92d4c431cac13ae51435",
+   "bytes": 7254
+  },
+  {
+   "doc_id": "droplets--how-to--connect-private-droplet",
+   "title": "How to Connect to a Private Droplet",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/connect-private-droplet/",
+   "lastmod": "2026-06-19T00:00:00+00:00",
+   "sha256": "7bbe196eca16895aa5344dab9955f356597f945e7a99414d2db3376fc5471d20",
+   "bytes": 8291
+  },
+  {
+   "doc_id": "droplets--how-to--connect-with-console",
+   "title": "How to Connect to Droplets with the Droplet Console",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/connect-with-console/",
+   "lastmod": "2026-06-30T00:00:00+00:00",
+   "sha256": "c26aae44203d265af76e4301eef955fda14ffd82d86e3d2f7a353fb2af1497f9",
+   "bytes": 6804
+  },
+  {
+   "doc_id": "droplets--how-to--connect-with-ssh",
+   "title": "How to Connect to Droplets with SSH",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/connect-with-ssh/",
+   "lastmod": "2026-06-19T00:00:00+00:00",
+   "sha256": "03d0c6f6777f4b762295cb20d158ddcdb230a914c7b3fb970bcb333957fcfc63",
+   "bytes": 3865
+  },
+  {
+   "doc_id": "droplets--how-to--connect-with-ssh--openssh",
+   "title": "How to Connect to your Droplet with OpenSSH",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/connect-with-ssh/openssh/",
+   "lastmod": "2025-06-17T00:00:00+00:00",
+   "sha256": "f161c90693dd0d2eb9cb94f09ab72962efa810940a7171209c70ee142f41c4a9",
+   "bytes": 5815
+  },
+  {
+   "doc_id": "droplets--how-to--connect-with-ssh--putty",
+   "title": "How to Connect to your Droplet with PuTTY on Windows",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/connect-with-ssh/putty/",
+   "lastmod": "2025-02-21T00:00:00+00:00",
+   "sha256": "73d377d889b2760e80a53b46abcba258252ae71acba656790ff684b7b7243710",
+   "bytes": 2517
+  },
+  {
+   "doc_id": "droplets--how-to--create-private-droplet",
+   "title": "How to Create Private Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/create-private-droplet/",
+   "lastmod": "2026-07-22T00:00:00+00:00",
+   "sha256": "ec01030de5c878fff60d49f7b8ad635358e187c2295f9796c66a6e546de52e7a",
+   "bytes": 6115
+  },
+  {
+   "doc_id": "droplets--how-to--create",
+   "title": "How to Create a Droplet",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/create/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "03644d3f9a3b534c5576f46f81e848281ed717f158c67349fb426d4eb6b31a7a",
+   "bytes": 27704
+  },
+  {
+   "doc_id": "droplets--how-to--destroy",
+   "title": "How to Destroy a Droplet from the DigitalOcean Control Panel",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/destroy/",
+   "lastmod": "2026-11-05T00:00:00+00:00",
+   "sha256": "3db89b96570d3b541cc84411b9cedea673a22b7e2c912d4522170d581c98e688",
+   "bytes": 6685
+  },
+  {
+   "doc_id": "droplets--how-to--gpu",
+   "title": "How to Create and Configure GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "9375a3660d04d0f73e3b0a65d4fd2cdadd1825cd7ec1d6bc938688ec43f7e964",
+   "bytes": 4251
+  },
+  {
+   "doc_id": "droplets--how-to--gpu--configure-multi-node",
+   "title": "How to Configure Multi-Node GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/configure-multi-node/",
+   "lastmod": "2026-11-04T00:00:00+00:00",
+   "sha256": "2d2be616d4b05e2eff43706b47a7791c048f4c4681181f22b1fe8ab4a67fa6d5",
+   "bytes": 15472
+  },
+  {
+   "doc_id": "droplets--how-to--gpu--configure-rail-optimized-fabric",
+   "title": "How to Configure Multi-Node B300 GPU Droplets on the Rail-Optimized Fabric",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/configure-rail-optimized-fabric/",
+   "lastmod": "2026-11-04T00:00:00+00:00",
+   "sha256": "e8f71d5e80c1c2e7b340d6dc9c417ac30af6fd505caacb35e69d947608700ff7",
+   "bytes": 19538
+  },
+  {
+   "doc_id": "droplets--how-to--gpu--create",
+   "title": "How to Create GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/create/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "8ce27da292d4a0149e6378124ac15bcc98fb62d4e338aee5f6e94a88d28e1be8",
+   "bytes": 12171
+  },
+  {
+   "doc_id": "droplets--how-to--gpu--enable-metrics",
+   "title": "How to Enable GPU Metrics on GPU Droplets with DCGM",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/enable-metrics/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "4f266663adca4c25ca37e54857676bfdbdcfc48b199b25722b3ebb2e103a3168",
+   "bytes": 10528
+  },
+  {
+   "doc_id": "droplets--how-to--gpu--tune-networking",
+   "title": "How to Tune Network Performance on GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/tune-networking/",
+   "lastmod": "2026-11-06T00:00:00+00:00",
+   "sha256": "45e71fe8c2342b13cd94b8c7ef81dff191ccedc0c9fa40a71b3a6a8bd87ec2c0",
+   "bytes": 3947
+  },
+  {
+   "doc_id": "droplets--how-to--gpu--use-scratch-disk",
+   "title": "How to Use the Scratch Disk on GPU Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/gpu/use-scratch-disk/",
+   "lastmod": "2026-04-23T00:00:00+00:00",
+   "sha256": "55be7a31f56ef96a24fc499ad54ea447370e14ece56fdd5ec15b273c5b3e774e",
+   "bytes": 2074
+  },
+  {
+   "doc_id": "droplets--how-to--kernel",
+   "title": "How to Manage a Droplet's Kernel",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/kernel/",
+   "lastmod": "2026-03-23T00:00:00+00:00",
+   "sha256": "226f0a28ab0f5791d95deed458cd0c55e861c37723b23e6449e32305e802e21a",
+   "bytes": 12753
+  },
+  {
+   "doc_id": "droplets--how-to--kernel--grubloader",
+   "title": "How to Switch to Internal Kernel Management with the DigitalOcean GrubLoader Kernel",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/kernel/grubloader/",
+   "lastmod": "2026-04-15T00:00:00+00:00",
+   "sha256": "3764d57a8e0096ea62e9201b4df6c0c577912bd76b0692488c26b58a82e5e599",
+   "bytes": 3974
+  },
+  {
+   "doc_id": "droplets--how-to--kernel--upgrade",
+   "title": "How to Upgrade to the Latest Kernel",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/kernel/upgrade/",
+   "lastmod": "2026-04-15T00:00:00+00:00",
+   "sha256": "036b19cb964cf823ce079b102158fd09d61566dd078e980cac375a9820b3f546",
+   "bytes": 4725
+  },
+  {
+   "doc_id": "droplets--how-to--kernel--use-non-default",
+   "title": "How to Boot into a Specific Kernel Version",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/kernel/use-non-default/",
+   "lastmod": "2026-07-16T00:00:00+00:00",
+   "sha256": "6bd0443f965a84b720b650d6e0c403e3890008d7102717ebef6bac5017c405d2",
+   "bytes": 12428
+  },
+  {
+   "doc_id": "droplets--how-to--manage-agent",
+   "title": "How to Install or Uninstall the DigitalOcean Droplet Agent",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/manage-agent/",
+   "lastmod": "2026-05-11T00:00:00+00:00",
+   "sha256": "590e80bdf1db765a20e802fbd01fa2ea1de58f229354560e4ca3440468a260ff",
+   "bytes": 3039
+  },
+  {
+   "doc_id": "droplets--how-to--provide-user-data",
+   "title": "How to Provide User Data During Droplet Creation",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/provide-user-data/",
+   "lastmod": "2026-09-23T00:00:00+00:00",
+   "sha256": "de4e08f9cee5f0e3ff4326a1c8257deb1e0f0fb6bc27be32fa3e5979559a5a26",
+   "bytes": 4100
+  },
+  {
+   "doc_id": "droplets--how-to--rebuild",
+   "title": "How to Rebuild Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/rebuild/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "e9f5b85f38f189f0db7aa1688fcdef92db0ebef2498abd0ff198399e22f04297",
+   "bytes": 15038
+  },
+  {
+   "doc_id": "droplets--how-to--recovery",
+   "title": "How to Recover Access or Data with the Droplet Recovery ISO and Recovery Console",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/recovery/",
+   "lastmod": "2024-11-22T00:00:00+00:00",
+   "sha256": "9bb494a5e37c973768dc6a786231b378134f605d4d49217ab0cb9e074dc5b789",
+   "bytes": 1668
+  },
+  {
+   "doc_id": "droplets--how-to--recovery--recovery-console",
+   "title": "How to Recover Access to Droplets using the Recovery Console",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/recovery/recovery-console/",
+   "lastmod": "2026-11-17T00:00:00+00:00",
+   "sha256": "e3b1bac061d38eedce65593d31a02ff569d6f8d367f2c592a2bfea4f9fb78593",
+   "bytes": 6100
+  },
+  {
+   "doc_id": "droplets--how-to--recovery--recovery-iso",
+   "title": "How to Recover Data from Droplets with the Recovery ISO",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/recovery/recovery-iso/",
+   "lastmod": "2026-04-15T00:00:00+00:00",
+   "sha256": "20c85d396b9fdc7204f9676cc62a296ed8357b3f104c0e27dd04b710f788c45e",
+   "bytes": 10655
+  },
+  {
+   "doc_id": "droplets--how-to--resize",
+   "title": "How to Resize Droplets for Vertical Scaling",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/resize/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "cb42c050480ab092d0a48c7d39587c3d2d22eb3f71f5f8921e986040b8e6c78a",
+   "bytes": 20836
+  },
+  {
+   "doc_id": "droplets--how-to--tag",
+   "title": "How to Tag Droplets",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/tag/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "5988eb454e3934b3c39dcd89d4495ef5fe4388a6552ae5227e89bb7d40ec713c",
+   "bytes": 7950
+  },
+  {
+   "doc_id": "droplets--how-to--track-performance",
+   "title": "How to Track Performance with Droplet Graphs",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/track-performance/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "5c94f6cbf3778b158b1042fc2daab8aaebab6ce69289d4d8fee842a2a9971a13",
+   "bytes": 5646
+  },
+  {
+   "doc_id": "droplets--how-to--transfer-files",
+   "title": "How to Transfer Files to Droplets With FileZilla",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/transfer-files/",
+   "lastmod": "2024-12-18T00:00:00+00:00",
+   "sha256": "18aa211fa0c607882c31c128b03ae34384f7d1a254b5664fa516af67eb3d383b",
+   "bytes": 4584
+  },
+  {
+   "doc_id": "droplets--how-to--use-autoscale-pools",
+   "title": "How to Use Droplet Autoscale Pools for Automatic Horizontal Scaling",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/how-to/use-autoscale-pools/",
+   "lastmod": "2026-12-01T00:00:00+00:00",
+   "sha256": "67670773bf9a0b0aeaf57d47547174d282e8f95feaf77468fa45b3f0e462f6b3",
+   "bytes": 10427
+  },
+  {
+   "doc_id": "droplets--reference",
+   "title": "Droplet Reference",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/reference/",
+   "lastmod": "2026-11-19T00:00:00+00:00",
+   "sha256": "c65f521d29ac00163dfb51032e60fe3a69a643a635062b3f48e2fc52a161f274",
+   "bytes": 2105
+  },
+  {
+   "doc_id": "droplets--support",
+   "title": "Droplets Support",
+   "product": "Droplets",
+   "url": "https://docs.digitalocean.com/products/droplets/support/",
+   "lastmod": "2022-06-13T00:00:00+00:00",
+   "sha256": "01aa0ae96a1df013e67892aebf75d6fa9460ef1a27e052fe0dc7c19c1bb75144",
+   "bytes": 14707
+  },
+  {
+   "doc_id": "inference",
+   "title": "Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/",
+   "lastmod": "2026-10-12T00:00:00+00:00",
+   "sha256": "c8cb193662854ea85b14ca690f92cb2152c7830f0474314ac0392929a8123acb",
+   "bytes": 4416
+  },
+  {
+   "doc_id": "inference--concepts",
+   "title": "Inference Concepts",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "8cad789c50537346356f8bdebaadbaa5b15f9f2f941000d87f5956815496c124",
+   "bytes": 2883
+  },
+  {
+   "doc_id": "inference--concepts--agent-instructions",
+   "title": "Agent Instructions Best Practices for DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/agent-instructions/",
+   "lastmod": "2026-10-12T00:00:00+00:00",
+   "sha256": "bf5f83bf4e07489894649ef5b2af0448e1179de7fa0494d45a8760e3bb2cfde4",
+   "bytes": 14904
+  },
+  {
+   "doc_id": "inference--concepts--chunking-strategies",
+   "title": "Chunking Best Practices for DigitalOcean Knowledge Base Indexing",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/chunking-strategies/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "88fe4a809fd000ef2be5a8086e95c72f4b5ee852dc322b756869cb21ef383042",
+   "bytes": 8227
+  },
+  {
+   "doc_id": "inference--concepts--context-management",
+   "title": "Best Practices for Context Management when Generating Code with AI Agents",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/context-management/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "c8b9a33deb560e5455a854b964088b8484f80901c52b95c37b12bd09a456e97d",
+   "bytes": 7808
+  },
+  {
+   "doc_id": "inference--concepts--function-instructions",
+   "title": "Function Instructions Best Practices for DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/function-instructions/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "79ff7c1844f1d2c51f6d75f5ba3bc4cd2e5a15d7a7c2630c9707b42fa81e4c91",
+   "bytes": 8035
+  },
+  {
+   "doc_id": "inference--concepts--prompts-best-practices",
+   "title": "Prompt Writing Best Practices",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/prompts-best-practices/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "1879a51ff53424234b25ccbf1526c528cb6734f8b738907e9dca255d834cf270",
+   "bytes": 4758
+  },
+  {
+   "doc_id": "inference--concepts--retrieval",
+   "title": "DigitalOcean Knowledge Base Retrieval Best Practices",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/retrieval/",
+   "lastmod": "2026-11-06T00:00:00+00:00",
+   "sha256": "e4644664c0b56cd0c8d40954d47cfe6712d2fe8b5177156db3ac3e26c64789ee",
+   "bytes": 7301
+  },
+  {
+   "doc_id": "inference--concepts--system-instructions",
+   "title": "System Instructions Best Practices for DigitalOcean Knowledge Bases",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/system-instructions/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "8fc41d7020cb0d8d009fa7bb429aff55ef0de4e5ca015ce4d363d8e60b43fc97",
+   "bytes": 2197
+  },
+  {
+   "doc_id": "inference--concepts--workspaces",
+   "title": "Effectively Group Agents in Workspaces for DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/concepts/workspaces/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "c1b998e4519b524ea26f42367d9be58ce8198e6949506f79a521605adfe6b252",
+   "bytes": 3244
+  },
+  {
+   "doc_id": "inference--details",
+   "title": "Inference Details",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "c715a28960e7da4f2be48f715405487f8db4032a496675d754f9144637a00945",
+   "bytes": 2274
+  },
+  {
+   "doc_id": "inference--details--availability",
+   "title": "Inference Availability",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/availability/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "6314bf7e6824019b1f2da1016535e5b679bcb583a2cd4a350a2a6d790ae8041c",
+   "bytes": 1196
+  },
+  {
+   "doc_id": "inference--details--data-privacy",
+   "title": "DigitalOcean AI Data Privacy",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/data-privacy/",
+   "lastmod": "2026-11-10T00:00:00+00:00",
+   "sha256": "14b6418b0ec43f3da1e6868c87c1d639c87920767f8c433fe64dc15fa414aea2",
+   "bytes": 11757
+  },
+  {
+   "doc_id": "inference--details--features",
+   "title": "Inference Features",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/features/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "62b9285302ef09d8f8df882394485273f76d611b4993a1084102d36a1486b3d3",
+   "bytes": 28552
+  },
+  {
+   "doc_id": "inference--details--limits",
+   "title": "Inference Limits",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/limits/",
+   "lastmod": "2026-12-02T00:00:00+00:00",
+   "sha256": "90c82c3531fdf39bc113a54958514b0c497aec8036ce4f012c3e5b620ba653ff",
+   "bytes": 20015
+  },
+  {
+   "doc_id": "inference--details--model-support-policy",
+   "title": "Model Support Policy",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/model-support-policy/",
+   "lastmod": "2026-12-02T00:00:00+00:00",
+   "sha256": "e00b6ff69e31b2aab03ed3a3f32d561eb3edeafc8d75700b6faae8f0aad9764c",
+   "bytes": 7709
+  },
+  {
+   "doc_id": "inference--details--models",
+   "title": "Supported Models on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/models/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "a26b5a653abfffb717008c925b93b0a7c03e742dbfaa9298df1bef338b526902",
+   "bytes": 38248
+  },
+  {
+   "doc_id": "inference--details--pricing",
+   "title": "Inference Pricing",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/pricing/",
+   "lastmod": "2026-12-10T00:00:00+00:00",
+   "sha256": "858c41db38e98ae367533b29973e7a8b6f51e7afe51858f33bfbf434889e08c6",
+   "bytes": 28925
+  },
+  {
+   "doc_id": "inference--details--website-crawler",
+   "title": "DigitalOcean AI Website Crawler",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/details/website-crawler/",
+   "lastmod": "2026-12-03T00:00:00+00:00",
+   "sha256": "05c79b0cac0b9f62fec0a7293a3731e3810737ff15febd9fe54958c6f9cb49bb",
+   "bytes": 2328
+  },
+  {
+   "doc_id": "inference--getting-started",
+   "title": "Getting Started with Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/getting-started/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "c2ad1421b32610a4f0395c227ed26f3ccccbc0e2e79dd2025ffb33d0c896b3d9",
+   "bytes": 1177
+  },
+  {
+   "doc_id": "inference--getting-started--quickstart",
+   "title": "Inference Quickstart",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/getting-started/quickstart/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "e1f8befe1b1ed6aa7ac34f0927a4ba93269e7d63c4f316a0c97e12fbe38548f8",
+   "bytes": 20108
+  },
+  {
+   "doc_id": "inference--getting-started--use-rag-playground",
+   "title": "Test DigitalOcean Knowledge Base Retrieval Using RAG Playground",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/getting-started/use-rag-playground/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "a95a239899be3cf7187254c893a1b315e0b528a6c643e12293c5586690d844b3",
+   "bytes": 4534
+  },
+  {
+   "doc_id": "inference--how-to",
+   "title": "Inference How-Tos",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/",
+   "lastmod": "2026-04-23T00:00:00+00:00",
+   "sha256": "9309331e95ac1965d4f3a812d021bd311ce3dadc5038f124b7d12f492aa1d2f2",
+   "bytes": 11285
+  },
+  {
+   "doc_id": "inference--how-to--attach-agent-knowledge-bases",
+   "title": "How to Attach and Detach DigitalOcean Knowledge Bases on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/attach-agent-knowledge-bases/",
+   "lastmod": "2026-09-30T00:00:00+00:00",
+   "sha256": "bfc910b9d376607e9c62b140b025398d7e83612e93057f7f92171a1e701e10da",
+   "bytes": 6461
+  },
+  {
+   "doc_id": "inference--how-to--browse-model-catalog",
+   "title": "How to Browse Models in Model Catalog",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/browse-model-catalog/",
+   "lastmod": "2026-10-23T00:00:00+00:00",
+   "sha256": "6a36dc7ccb8b3cc68744d390ca50226b2baeaea04eec772f2f75632b628fd4dc",
+   "bytes": 6193
+  },
+  {
+   "doc_id": "inference--how-to--create-agents",
+   "title": "How to Create Agents on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/create-agents/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "6d78e43090ddca7d262fe7fbcb5b3849a6bc718fb734b586990337b4c1fde80a",
+   "bytes": 11403
+  },
+  {
+   "doc_id": "inference--how-to--create-manage-agent-knowledge-bases",
+   "title": "How to Create, Edit, and Destroy DigitalOcean Knowledge Bases on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/create-manage-agent-knowledge-bases/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "76b53db85efd8e2b406e8a9f11f636439ece7d2055960f0f32893f851f6a053e",
+   "bytes": 78057
+  },
+  {
+   "doc_id": "inference--how-to--destroy-agents",
+   "title": "How to Destroy Agents Using the Control Panel on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/destroy-agents/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "8c82974ba632d85905193ab5cad448a9c3cb221a365475b796055986d34f5246",
+   "bytes": 2708
+  },
+  {
+   "doc_id": "inference--how-to--evaluate-agents",
+   "title": "How to Evaluate Agent Performance on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/evaluate-agents/",
+   "lastmod": "2026-10-12T00:00:00+00:00",
+   "sha256": "a11a2acf06d6392ae63f0b433a9f6c737a7323bd5abe3aca6b21d23ce67b3f3c",
+   "bytes": 12942
+  },
+  {
+   "doc_id": "inference--how-to--generate-images-from-text-prompts",
+   "title": "How to Generate Images from Text Prompts",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/generate-images-from-text-prompts/",
+   "lastmod": "2026-12-02T00:00:00+00:00",
+   "sha256": "6963f0c4a0ed202812d47c2bcff27aeab455d266c6c2c2742e4c628dcae787dd",
+   "bytes": 6293
+  },
+  {
+   "doc_id": "inference--how-to--generate-vector-embeddings",
+   "title": "How to Convert Text Into Dense Vector Representations",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/generate-vector-embeddings/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "f9bea90965a2733cb7c719a00029ac9c62af9e7fada936fbf898b6620bd8d58c",
+   "bytes": 4977
+  },
+  {
+   "doc_id": "inference--how-to--import-models",
+   "title": "How to Import Your Own Models (BYOM)",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/import-models/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "92b80a58245a9f796939b5714417cbd876faea5b8a666bd65db0934514223619",
+   "bytes": 16894
+  },
+  {
+   "doc_id": "inference--how-to--manage-agent-guardrails",
+   "title": "How to Attach, Edit, Duplicate, and Destroy Agent Guardrails on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/manage-agent-guardrails/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "13396765aa693b74e5d3b38551404607c5ed2642a25098261c81cb07979b24c9",
+   "bytes": 11565
+  },
+  {
+   "doc_id": "inference--how-to--manage-agent-versions",
+   "title": "How to Rollback to a Previous Version of Agents on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/manage-agent-versions/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "db38ce6cbe2bccb2466a46b4ef33acc0211dfff50915b22f7812dd7249e759ff",
+   "bytes": 2213
+  },
+  {
+   "doc_id": "inference--how-to--manage-model-access-keys",
+   "title": "How to Create and Manage Model Access Keys",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/manage-model-access-keys/",
+   "lastmod": "2026-11-06T00:00:00+00:00",
+   "sha256": "d398ab379449a198512680103b6dfc39ef0d5962a25ade91d34aee4cc6ce6462",
+   "bytes": 12482
+  },
+  {
+   "doc_id": "inference--how-to--manage-model-provider-keys",
+   "title": "How to Add, Edit, or Delete Partner Provider Keys on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/manage-model-provider-keys/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "9edfdf358f6acf08f15c35ae3bdad69c21d091bcdb1395afbd6f6325e0400883",
+   "bytes": 4001
+  },
+  {
+   "doc_id": "inference--how-to--manage-serverless-inference-prepayment",
+   "title": "How to Manage Serverless Inference Prepayment",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/manage-serverless-inference-prepayment/",
+   "lastmod": "2026-12-02T00:00:00+00:00",
+   "sha256": "52a96bf862e77331ddd2a9ec82109146df2165a75c936c141dbf4c70e1b85f2c",
+   "bytes": 7425
+  },
+  {
+   "doc_id": "inference--how-to--manage-workspaces",
+   "title": "How to Create and Manage Workspaces on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/manage-workspaces/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "1d778cf3f0e9ee8ef8c674855cec5f3e626000b63c1d1e1972db7c8e6ce266d0",
+   "bytes": 4897
+  },
+  {
+   "doc_id": "inference--how-to--retrieve-available-models",
+   "title": "How to Retrieve Available Models",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/retrieve-available-models/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "da17c5b9e19de3d12a7ed9cbd4f9e64c026a851d3904f89e25618c6c5a0ed9cb",
+   "bytes": 3351
+  },
+  {
+   "doc_id": "inference--how-to--route-agent-functions",
+   "title": "How to Route Functions in Agents on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/route-agent-functions/",
+   "lastmod": "2026-09-30T00:00:00+00:00",
+   "sha256": "06a0e2a470b38cf6ab16f8d3f7c93d49ee90098dafc78ec34b51539d9d566ed7",
+   "bytes": 10466
+  },
+  {
+   "doc_id": "inference--how-to--route-agents",
+   "title": "How to Route to Multiple Agents on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/route-agents/",
+   "lastmod": "2026-09-30T00:00:00+00:00",
+   "sha256": "8879ccf2d8cf3158abb29c940b53b1b736beb994fbcfe189e05b5eed6c291c78",
+   "bytes": 5262
+  },
+  {
+   "doc_id": "inference--how-to--si-endpoints",
+   "title": "Serverless Inference API Endpoints",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/si-endpoints/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "d10eebfade46a187ee5462a10eb999d0a4501c4bffd7c9887f3ca52ad6544572",
+   "bytes": 8667
+  },
+  {
+   "doc_id": "inference--how-to--si-overview",
+   "title": "Serverless Inference Overview",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/si-overview/",
+   "lastmod": "2026-12-02T00:00:00+00:00",
+   "sha256": "6442cdca70ed6c1234a92567f77a95a021984939418969b87e73a588e5753b88",
+   "bytes": 4222
+  },
+  {
+   "doc_id": "inference--how-to--test-agents",
+   "title": "How to Test Agents Using the Agent Playground on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/test-agents/",
+   "lastmod": "2026-06-29T00:00:00+00:00",
+   "sha256": "ce8ec906c8133bcde154c8fe4f4d22b9ac810e7007319b1749f35c4d85160d92",
+   "bytes": 16994
+  },
+  {
+   "doc_id": "inference--how-to--test-knowledge-base-retrieval",
+   "title": "Test DigitalOcean Knowledge Base Retrieval Using RAG Playground",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/test-knowledge-base-retrieval/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "0e6a8550cdd2bfc5a065956ded1b9b3d2564d30e62f76f91ae5c99367b35b3a5",
+   "bytes": 4023
+  },
+  {
+   "doc_id": "inference--how-to--use-agent-platform",
+   "title": "Use Agent Platform",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-agent-platform/",
+   "lastmod": "2026-10-12T00:00:00+00:00",
+   "sha256": "5bbb027feaf6750158177ebff646f5ea8f07b18f8af7c766efacbf60d6ff1b50",
+   "bytes": 4978
+  },
+  {
+   "doc_id": "inference--how-to--use-agents",
+   "title": "How to Use Agents in Your Applications on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-agents/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "1060a6e4ea4f1dcf3ea8cb878b80aaa2d987c8e30f4512a49a01cbe9eccf3bb9",
+   "bytes": 18237
+  },
+  {
+   "doc_id": "inference--how-to--use-batch-inference",
+   "title": "How to Use Batch Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-batch-inference/",
+   "lastmod": "2026-10-16T00:00:00+00:00",
+   "sha256": "460e7a795aa1a971599d5d8deb93439111e4cea3b607695111b0468d32d8e307",
+   "bytes": 38202
+  },
+  {
+   "doc_id": "inference--how-to--use-chat-completions-api",
+   "title": "How to Send Prompts to a Model Using the Chat Completions API",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-chat-completions-api/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "e6cd9e442a0659f84c167ed3b24e05413520e213f2dc7c6303e412335343e015",
+   "bytes": 6608
+  },
+  {
+   "doc_id": "inference--how-to--use-dedicated-inference",
+   "title": "How to Use Dedicated Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-dedicated-inference/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "c3cf52b11b6eaa4ab86ed5c0f1c5021554f42cf5c09c2228d65f733c55cb4a44",
+   "bytes": 19311
+  },
+  {
+   "doc_id": "inference--how-to--use-fal-models",
+   "title": "How to Use fal Models to Generate Image, Audio, or Text-to-Speech",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-fal-models/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "c7f85e56255a12bc9c465859ca811657df0bf81cc8dfbc58c8a043c2b661576b",
+   "bytes": 4764
+  },
+  {
+   "doc_id": "inference--how-to--use-inference-router",
+   "title": "How to Use Inference Router",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-inference-router/",
+   "lastmod": "2026-10-12T00:00:00+00:00",
+   "sha256": "f34834b2dd80e415a2e729d142d401e7e7425fea8b3eb43d081e6c3781d1ea5d",
+   "bytes": 13991
+  },
+  {
+   "doc_id": "inference--how-to--use-messages-api",
+   "title": "How to Use Claude Code and Other Agentic Workflows with Messages API on DigitalOcean",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-messages-api/",
+   "lastmod": "2026-10-16T00:00:00+00:00",
+   "sha256": "d53cb822355ffb2f4b24d3cab3d6afcfe37910cf661ce226d99899ce4e74da90",
+   "bytes": 3096
+  },
+  {
+   "doc_id": "inference--how-to--use-model-playground",
+   "title": "Test and Compare Models Using the Model Playground",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-model-playground/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "bbfa513c42847f9450e44eaa23fb32d363ba938d080765569025804b7b16ea96",
+   "bytes": 15729
+  },
+  {
+   "doc_id": "inference--how-to--use-multimodal-inference",
+   "title": "How to Use Multimodal Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-multimodal-inference/",
+   "lastmod": "2026-11-09T00:00:00+00:00",
+   "sha256": "4e23c90045ca4b324247b92e087e5e341d4879393784d6d80280314b5b51e424",
+   "bytes": 11193
+  },
+  {
+   "doc_id": "inference--how-to--use-prompt-caching",
+   "title": "How to Use Prompt Caching in Serverless Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-prompt-caching/",
+   "lastmod": "2026-10-20T00:00:00+00:00",
+   "sha256": "a4f2bab21a80ca54af8cf5d13b0e24753799b98e64e22a398e54ee9fb2db5e21",
+   "bytes": 18566
+  },
+  {
+   "doc_id": "inference--how-to--use-reasoning",
+   "title": "How to Use Reasoning with the Chat Completions and Responses API",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-reasoning/",
+   "lastmod": "2026-04-28T00:00:00+00:00",
+   "sha256": "c9321bd76495df29668ac708a50aee052a7ffe8de81bf9a0e0182fd103a7b43f",
+   "bytes": 4996
+  },
+  {
+   "doc_id": "inference--how-to--use-responses-api",
+   "title": "How to Send Prompts to a Model Using the Responses API",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-responses-api/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "5514ea0bcec3d74a62f071e5b7c599df9cede0be3052743d2afb9222ebc3d004",
+   "bytes": 6087
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools",
+   "title": "How to Use Server-Side Tools",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "05ac9d42fafe616f79c7dc0f85aff358d5f31188532941fe114f96b62179a36a",
+   "bytes": 10180
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools--retrieve-knowledge-base",
+   "title": "How to Retrieve Knowledge Base Content",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/retrieve-knowledge-base/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "536dac2c2dd10695c0e8fc985183f32014f432d26346e9bbf3d22c01fd829c98",
+   "bytes": 8271
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools--use-mcp",
+   "title": "How to Use Model Context Protocol (MCP)",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/use-mcp/",
+   "lastmod": "2026-10-16T00:00:00+00:00",
+   "sha256": "c372baa1ebb7ca9677ebd30e12a6b6459272c0e3ed1bbfbbb8924acb47da1e47",
+   "bytes": 12058
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools--use-model-synthesis-tool",
+   "title": "How to Use the Model Synthesis Tool",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/use-model-synthesis-tool/",
+   "lastmod": "2026-11-23T00:00:00+00:00",
+   "sha256": "7f9ad2429478ae8964ffd61e6bafd224abc202e56517446a6e3fa2f70b8b86b3",
+   "bytes": 25649
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools--use-provider-agentic-tools",
+   "title": "How to Use Provider Passthrough Tools",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/use-provider-agentic-tools/",
+   "lastmod": "2026-10-16T00:00:00+00:00",
+   "sha256": "06cce414335c7fdfe47a86cfcc1715961648962b8a4d0d9f7d5c8c00e2a92433",
+   "bytes": 44371
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools--use-web-fetch",
+   "title": "How to Use Web Fetch",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/use-web-fetch/",
+   "lastmod": "2026-10-16T00:00:00+00:00",
+   "sha256": "4826bf14e8d7c3914f6df6ac61c502a0e2f90e6af5ded1fc6d2e942ae98270ad",
+   "bytes": 4253
+  },
+  {
+   "doc_id": "inference--how-to--use-server-side-tools--use-web-search",
+   "title": "How to Use Web Search",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-server-side-tools/use-web-search/",
+   "lastmod": "2026-10-16T00:00:00+00:00",
+   "sha256": "c75a9c8035e83e03f06071533e1a1bc5a9d2674585adce074e66a7d30d973e5f",
+   "bytes": 6026
+  },
+  {
+   "doc_id": "inference--how-to--use-serverless-after-model-update",
+   "title": "How to Use Serverless Inference After Updating to Another Model",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-serverless-after-model-update/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "14274fcc7b7718ae368965c6c6e81437b267ff1479a7a1653eac2f7562d4346a",
+   "bytes": 1347
+  },
+  {
+   "doc_id": "inference--how-to--use-serverless-inference",
+   "title": "Use Serverless Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-serverless-inference/",
+   "lastmod": "2026-06-29T00:00:00+00:00",
+   "sha256": "6b32d44f7fa3533209fb4769457c1535efc0f3832d17af81de7db714dba67564",
+   "bytes": 3807
+  },
+  {
+   "doc_id": "inference--how-to--use-signals-with-serverless-inference",
+   "title": "How to Use Signals with Serverless Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-signals-with-serverless-inference/",
+   "lastmod": "2026-11-10T00:00:00+00:00",
+   "sha256": "8a483714b427db8e86a474a012a7f044944e8742bffc930f4d48d377f1ddef03",
+   "bytes": 40574
+  },
+  {
+   "doc_id": "inference--how-to--use-system-one-api",
+   "title": "How to Send Requests to a Model Using the System One API",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-system-one-api/",
+   "lastmod": "2026-09-28T00:00:00+00:00",
+   "sha256": "2ea82d76bf92d87c40a576975deff1c845e9143a90da4de397db6b3a26baf716",
+   "bytes": 10561
+  },
+  {
+   "doc_id": "inference--how-to--use-with-coding-agents",
+   "title": "How to Use Coding Agents With DigitalOcean",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/use-with-coding-agents/",
+   "lastmod": "2026-12-02T00:00:00+00:00",
+   "sha256": "c11bbe90621daf12435d2202c0628a013d7bce5ed9927c584afa2ed0fb40183b",
+   "bytes": 17259
+  },
+  {
+   "doc_id": "inference--how-to--view-agent-observability",
+   "title": "How to View Agent Metrics and Logs on DigitalOcean Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/view-agent-observability/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "68dd4e1b6e740dbb881ee201036b687b2ae97ecca2e984193a5ff8181ba7a915",
+   "bytes": 3256
+  },
+  {
+   "doc_id": "inference--how-to--view-serverless-inference-metrics",
+   "title": "How to View Serverless Inference Metrics",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/how-to/view-serverless-inference-metrics/",
+   "lastmod": "2026-10-29T00:00:00+00:00",
+   "sha256": "65abb9b78021a5695732c0b08a4b956ec52c1e5a4568df2e511972238c7db266",
+   "bytes": 1850
+  },
+  {
+   "doc_id": "inference--reference",
+   "title": "Inference Reference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/",
+   "lastmod": "2026-11-19T00:00:00+00:00",
+   "sha256": "32a4a09d6f482bad0c7d854f719f94b03e2186acd6356f1d0c1a72dbb687a3da",
+   "bytes": 5361
+  },
+  {
+   "doc_id": "inference--reference--agent-evaluation-metrics",
+   "title": "Agent Evaluation Metrics",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/agent-evaluation-metrics/",
+   "lastmod": "2026-10-01T00:00:00+00:00",
+   "sha256": "89d5a050f0f17151ed270b28e5be26221b87314a6ad6bbda438b59de401fab09",
+   "bytes": 5463
+  },
+  {
+   "doc_id": "inference--reference--chunking-strategies",
+   "title": "Chunking Parameters",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/chunking-strategies/",
+   "lastmod": "2026-09-01T00:00:00+00:00",
+   "sha256": "951bbb5b3db0e017b18cb398d4f2f141df6ce3b7164707acceaa25544a4257bf",
+   "bytes": 2765
+  },
+  {
+   "doc_id": "inference--reference--cli",
+   "title": "Inference CLI Reference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/cli/",
+   "lastmod": "2026-09-30T00:00:00+00:00",
+   "sha256": "edced6f4e0027e1929421be45337e5f9437f2e4e33c786bed9d9b2594f851ea3",
+   "bytes": 2635
+  },
+  {
+   "doc_id": "inference--reference--dots",
+   "title": "Inference DoTs SDK Reference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/dots/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "4a5467eb2c8c468c10aae4a3c04b905d4527e5bd2d14ee417f8d3ea35f8b4e15",
+   "bytes": 2355
+  },
+  {
+   "doc_id": "inference--reference--godo",
+   "title": "Inference Godo SDK Reference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/godo/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "f72f02ba940af405f7e85e289f730ff8c7787c3949050e10b32161eb35ff6a15",
+   "bytes": 2167
+  },
+  {
+   "doc_id": "inference--reference--pydo",
+   "title": "Inference PyDo SDK Reference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/pydo/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "74f51f75b902eb52a12e11fdf45b2e05c431bba576c8196e5b6a3e58390d5dee",
+   "bytes": 2134
+  },
+  {
+   "doc_id": "inference--reference--quota-specific-response-headers",
+   "title": "Quota-Specific Response Headers For Serverless Inference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/quota-specific-response-headers/",
+   "lastmod": "2026-09-21T00:00:00+00:00",
+   "sha256": "ea000d156d4ebb73f1d37ae2e1d6466ccf2720eb7c9a9cda7e7daac4f1771f7e",
+   "bytes": 3451
+  },
+  {
+   "doc_id": "inference--reference--sdk",
+   "title": "Inference SDK Reference",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/sdk/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "93c7082a47697e29df87c6f28057ea4e9aeffc20949c42a5f28932c7dceb4b7e",
+   "bytes": 1599
+  },
+  {
+   "doc_id": "inference--reference--serverless-inference-metrics",
+   "title": "Serverless Inference Metrics",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/reference/serverless-inference-metrics/",
+   "lastmod": "2026-04-28T00:00:00+00:00",
+   "sha256": "56a60faa770b078d42aae3f8be606af078a7cf02de838c0bc4c0988c9b0de9f8",
+   "bytes": 3410
+  },
+  {
+   "doc_id": "inference--support",
+   "title": "Inference Support",
+   "product": "Inference",
+   "url": "https://docs.digitalocean.com/products/inference/support/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "b17ff92a4943d55f21d98ca388ac9dd32834f389c3f48652e3eacafa6e446090",
+   "bytes": 1297
+  },
+  {
+   "doc_id": "knowledge-bases",
+   "title": "DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/",
+   "lastmod": "2026-04-27T00:00:00+00:00",
+   "sha256": "3e3913d5fa1d690c8b46db069fdea3d7ac86b2db0177b6fc7a07a4d0cffea9b4",
+   "bytes": 7477
+  },
+  {
+   "doc_id": "knowledge-bases--concepts",
+   "title": "DigitalOcean Knowledge Bases Concepts",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/concepts/",
+   "lastmod": "2026-04-27T00:00:00+00:00",
+   "sha256": "47e7cf954a378201b5319fd908e3f335e8cff5bec0a84a032c58ad78fc2f066a",
+   "bytes": 1450
+  },
+  {
+   "doc_id": "knowledge-bases--concepts--data-services-chunking-strategies",
+   "title": "Chunking Best Practices for DigitalOcean Knowledge Base Indexing",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/concepts/data-services-chunking-strategies/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "06234bc90860323465aa56ed64942edaf20299ed8ee7569c042e879069062d7b",
+   "bytes": 8211
+  },
+  {
+   "doc_id": "knowledge-bases--concepts--data-services-retrieval",
+   "title": "DigitalOcean Knowledge Base Retrieval Best Practices",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/concepts/data-services-retrieval/",
+   "lastmod": "2026-11-06T00:00:00+00:00",
+   "sha256": "1ba06d7b4d0b586b26fe642d393d73a05efd0676284c8e6521c64ac98eaa0ab2",
+   "bytes": 7150
+  },
+  {
+   "doc_id": "knowledge-bases--concepts--data-services-system-instructions",
+   "title": "System Instructions Best Practices for DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/concepts/data-services-system-instructions/",
+   "lastmod": "2026-04-27T00:00:00+00:00",
+   "sha256": "036607c292103e2ce573735f4383c1ab23d526813f0ff4bb4ecc60185137edd0",
+   "bytes": 2034
+  },
+  {
+   "doc_id": "knowledge-bases--details",
+   "title": "DigitalOcean Knowledge Bases Details",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "3ef005e71f228b49a3601bfe03f6b72a6e03b4780d3b7589007cabc385094a2a",
+   "bytes": 1795
+  },
+  {
+   "doc_id": "knowledge-bases--details--availability",
+   "title": "DigitalOcean Knowledge Bases Availability",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/availability/",
+   "lastmod": "2026-05-27T00:00:00+00:00",
+   "sha256": "532613a471835819aafd075d325ef833b495e49e6bed7cbb64128749da330e5d",
+   "bytes": 1004
+  },
+  {
+   "doc_id": "knowledge-bases--details--features",
+   "title": "DigitalOcean Knowledge Bases Features",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/features/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "2c5742edf9f3b4069c7bce23ad992ab44af44bb30cbab99c80a56a5ac8799203",
+   "bytes": 5385
+  },
+  {
+   "doc_id": "knowledge-bases--details--knowledge-base-models",
+   "title": "Available Embeddings and Reranking Models for DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/knowledge-base-models/",
+   "lastmod": "2026-05-05T00:00:00+00:00",
+   "sha256": "e7921820fee16339a76142b2b6cafc471ac58ccbc02e7631fda966d80195192e",
+   "bytes": 3371
+  },
+  {
+   "doc_id": "knowledge-bases--details--limits",
+   "title": "DigitalOcean Knowledge Bases Limits",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/limits/",
+   "lastmod": "2026-11-06T00:00:00+00:00",
+   "sha256": "0ffbcaba103537c2abae85d6e09dc4b58ea01c6903bdcca3a622a0c2d6d6f978",
+   "bytes": 4855
+  },
+  {
+   "doc_id": "knowledge-bases--details--pricing",
+   "title": "DigitalOcean Knowledge Bases Pricing",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/pricing/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "1ae18d53a6c26c69420b5270d977beb9d6f7c151ca2bb44da22f2b35eacd56c3",
+   "bytes": 4712
+  },
+  {
+   "doc_id": "knowledge-bases--details--website-crawler",
+   "title": "DigitalOcean Website Crawler",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/details/website-crawler/",
+   "lastmod": "2026-12-03T00:00:00+00:00",
+   "sha256": "94c132bd72abc125e95973913fd9b1784b84015fe6da664e9e9e0ac50807e483",
+   "bytes": 2134
+  },
+  {
+   "doc_id": "knowledge-bases--getting-started",
+   "title": "Getting Started with DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/getting-started/",
+   "lastmod": "2026-04-27T00:00:00+00:00",
+   "sha256": "fa801e7cbe9079e0789fd0ff3341fb7e0691c76f0ccad4ab689e3d49256b51f8",
+   "bytes": 1039
+  },
+  {
+   "doc_id": "knowledge-bases--getting-started--data-services-use-rag-playground",
+   "title": "Test DigitalOcean Knowledge Base Retrieval Using RAG Playground",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/getting-started/data-services-use-rag-playground/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "e8a9d42473caf02174d1548bba8bf0ec1753a7db30bb14aab6138ff9bcbd4e12",
+   "bytes": 4337
+  },
+  {
+   "doc_id": "knowledge-bases--getting-started--quickstart",
+   "title": "DigitalOcean Knowledge Bases Quickstart",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/getting-started/quickstart/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "010ed33ac44bce45b076c5f8eabe24dc584c26e2da0b046f7412b5154f24bb3b",
+   "bytes": 11587
+  },
+  {
+   "doc_id": "knowledge-bases--how-to",
+   "title": "DigitalOcean Knowledge Bases How-Tos",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/",
+   "lastmod": "2026-04-27T00:00:00+00:00",
+   "sha256": "208840e04115dca10ebad5ab6809db83d26b6093207a605f271e3b942291953c",
+   "bytes": 2576
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--create",
+   "title": "How to Create DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/create/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "d9d27aa4250ac3527894e5410dfa0731184f9a63156e14430f21edafac962735",
+   "bytes": 27281
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--destroy",
+   "title": "How to Destroy DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/destroy/",
+   "lastmod": "2026-10-06T00:00:00+00:00",
+   "sha256": "1e9cbf92c87993e3a95d1e8e1463a779fedbc8a3c6d6c2804fed582e2c893332",
+   "bytes": 4090
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--edit-knowledge-bases",
+   "title": "How to Edit DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/edit-knowledge-bases/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "9c22c209bfd135b303309f342ceb55b94f112a9ee914ce5518d112928caa52bb",
+   "bytes": 7634
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--index-data-sources",
+   "title": "How to Re-Index or Auto-Index Data Sources",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/index-data-sources/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "7ab4dfb8a1d9d53021ea96fcb814c2313c4e013fec58d6aef6bff33e973d205b",
+   "bytes": 7822
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--manage-data-sources",
+   "title": "How to Manage Data Sources",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/manage-data-sources/",
+   "lastmod": "2026-12-03T00:00:00+00:00",
+   "sha256": "a4630f3fdd29b13a3b1befc70b39362f67f996fc0667fc29d4eeee45329ad7da",
+   "bytes": 17383
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--test-knowledge-base-retrieval",
+   "title": "Test DigitalOcean Knowledge Base Retrieval Using RAG Playground",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/test-knowledge-base-retrieval/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "cedbf102f615b4ecdac85368fd6bcb73f3e1609f58644633812582d0b156aed2",
+   "bytes": 3812
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--test-knowledge-bases",
+   "title": "How to Test DigitalOcean Knowledge Bases",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/test-knowledge-bases/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "4c0016b93684bc7855b62f32a04e4da287283120ec984d1357c05dad63812126",
+   "bytes": 16969
+  },
+  {
+   "doc_id": "knowledge-bases--how-to--view-indexing-jobs",
+   "title": "How to View Your Indexing Job Logs",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/how-to/view-indexing-jobs/",
+   "lastmod": "2026-10-06T00:00:00+00:00",
+   "sha256": "73d13bc2ec269e79e427d75d704ab0208906aa72c26b62618f4ab153ae405ada",
+   "bytes": 3688
+  },
+  {
+   "doc_id": "knowledge-bases--reference",
+   "title": "DigitalOcean Knowledge Bases Reference",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/reference/",
+   "lastmod": "2026-11-19T00:00:00+00:00",
+   "sha256": "26123b689ca50615ac9a367ab55acc1d51f7f5e41805590250d5ae9ce91cf254",
+   "bytes": 2797
+  },
+  {
+   "doc_id": "knowledge-bases--reference--data-services-chunking-strategies",
+   "title": "Chunking Parameters",
+   "product": "Knowledge Bases",
+   "url": "https://docs.digitalocean.com/products/knowledge-bases/reference/data-services-chunking-strategies/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "27162e4ce51069d238e765d765324c521adf6dc95221ada985d564b167ec060f",
+   "bytes": 2643
+  },
+  {
+   "doc_id": "spaces",
+   "title": "Spaces Object Storage",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "a83b3590630979cfe2f43b5668cd64b207fed7a05096650cda8d15a0d3bc00a4",
+   "bytes": 5016
+  },
+  {
+   "doc_id": "spaces--concepts",
+   "title": "Spaces Concepts",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/concepts/",
+   "lastmod": "2026-03-26T00:00:00+00:00",
+   "sha256": "4ac257281e20917362b58eaba8ce9f4e883781d9f538d8c305f104d9ed45e134",
+   "bytes": 778
+  },
+  {
+   "doc_id": "spaces--concepts--best-practices",
+   "title": "Spaces Performance Best Practices",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/concepts/best-practices/",
+   "lastmod": "2026-03-26T00:00:00+00:00",
+   "sha256": "f5401321a1d4e203d93bbfb4ced9c9894f967fa5b245341681d142d6192eb03a",
+   "bytes": 6681
+  },
+  {
+   "doc_id": "spaces--details",
+   "title": "Spaces Details",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/details/",
+   "lastmod": "2026-01-12T00:00:00+00:00",
+   "sha256": "97fdb63a8b3a44902848e1a15935e1c92057d20c980b9b6c50dc60435bab83b9",
+   "bytes": 1189
+  },
+  {
+   "doc_id": "spaces--details--availability",
+   "title": "Spaces Availability",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/details/availability/",
+   "lastmod": "2026-01-12T00:00:00+00:00",
+   "sha256": "55a89af0bd02087985e2c580d39f926400de94c9efcf178acec22e744c831dc1",
+   "bytes": 8559
+  },
+  {
+   "doc_id": "spaces--details--features",
+   "title": "Spaces Features",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/details/features/",
+   "lastmod": "2026-05-08T00:00:00+00:00",
+   "sha256": "404200d17d6bfd33c0f6939aa08c8d88c85de3909785da96bfa17066bc06b257",
+   "bytes": 5892
+  },
+  {
+   "doc_id": "spaces--details--limits",
+   "title": "Spaces Limits",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/details/limits/",
+   "lastmod": "2026-11-19T00:00:00+00:00",
+   "sha256": "7707a5ed14af89be2912a584075d70137697a06988bee42f3de120853decf51c",
+   "bytes": 10110
+  },
+  {
+   "doc_id": "spaces--details--pricing",
+   "title": "Spaces Pricing",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/details/pricing/",
+   "lastmod": "2026-11-17T00:00:00+00:00",
+   "sha256": "ce6d1756e802956991746e3cfd3579c16a5a294e296ccc8fe59d55849cf22831",
+   "bytes": 6586
+  },
+  {
+   "doc_id": "spaces--getting-started",
+   "title": "Getting Started with Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/getting-started/",
+   "lastmod": "2026-03-26T00:00:00+00:00",
+   "sha256": "59185b86325ca56a8eda42fc61a7a9bf850f3b1abbaab0b19b9cf33f1c44a695",
+   "bytes": 734
+  },
+  {
+   "doc_id": "spaces--getting-started--quickstart",
+   "title": "Spaces Quickstart",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/getting-started/quickstart/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "2e5a16fc17867258ce5ed8347b9394f47c3fb1a94093970e5c07a80286cf4d6c",
+   "bytes": 5435
+  },
+  {
+   "doc_id": "spaces--how-to",
+   "title": "Spaces How-Tos",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/",
+   "lastmod": "2025-08-18T00:00:00+00:00",
+   "sha256": "dee8e964370bf72a186b8d629e6415f19f68dd388827f9846855edf20b25f35f",
+   "bytes": 4363
+  },
+  {
+   "doc_id": "spaces--how-to--access-logs",
+   "title": "How to Configure DigitalOcean Spaces Access Logs",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/access-logs/",
+   "lastmod": "2026-11-25T00:00:00+00:00",
+   "sha256": "54b6230c40103aa701a21ca4e3254c4553204afef9c5b857e18b5bb312d40260",
+   "bytes": 6056
+  },
+  {
+   "doc_id": "spaces--how-to--add-and-remove-files",
+   "title": "How to Upload, Download, and Delete Files",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/add-and-remove-files/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "1ff7652145febfa73b97c07803a8efd8bd8d1857ccba183e8399df35139824b9",
+   "bytes": 8469
+  },
+  {
+   "doc_id": "spaces--how-to--configure-bucket-policies",
+   "title": "How to Configure Bucket Policies",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/configure-bucket-policies/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "c6d7120ebbb2b261d0ef9aa5f67d97e115db1d764a4aeb9ab3af7336dc93e6e8",
+   "bytes": 4092
+  },
+  {
+   "doc_id": "spaces--how-to--configure-cors",
+   "title": "How to Configure Cross-Origin Resource Sharing",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/configure-cors/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "b905d4ba067eddc2dcaf95dfe30488038cda31cbfe00d5e7450006309ae300e0",
+   "bytes": 4958
+  },
+  {
+   "doc_id": "spaces--how-to--configure-lifecycle-rules",
+   "title": "How to Configure Lifecycle Rules",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/configure-lifecycle-rules/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "bb80f65eab27c86107e3a2bbea58be1ed84e2be747bde58e734294bcbcdf9fd4",
+   "bytes": 2576
+  },
+  {
+   "doc_id": "spaces--how-to--create",
+   "title": "How to Create a DigitalOcean Spaces Bucket",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/create/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "9aaf67d40b88b6541218bbc29dbd2eed75352e8f35725eb58a2b596c015e9cdf",
+   "bytes": 9124
+  },
+  {
+   "doc_id": "spaces--how-to--destroy",
+   "title": "How to Destroy a DigitalOcean Spaces Bucket",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/destroy/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "edeba6aca42e2dd75ec9a47e4021c5dc85f795099ac5fd7d4ee7b08329cd9018",
+   "bytes": 3852
+  },
+  {
+   "doc_id": "spaces--how-to--enable-cdn",
+   "title": "How to Enable the DigitalOcean Spaces CDN",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/enable-cdn/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "dc0f2829624298376c66fb09eb60aa6451472f380d05df6cef5b49cdaa3b9a0a",
+   "bytes": 14932
+  },
+  {
+   "doc_id": "spaces--how-to--enable-versioning",
+   "title": "How to Configure DigitalOcean Spaces Versioning",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/enable-versioning/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "7f96e551f12444a8e287c848cf5bff6bff1c24d6b40c786f52c312b3e52657a9",
+   "bytes": 8019
+  },
+  {
+   "doc_id": "spaces--how-to--manage-access",
+   "title": "How to Manage Access to DigitalOcean Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/manage-access/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "d45525c291929180d7ccc440cb9ce3ddcfc266520f6ec6653304e0e739725d18",
+   "bytes": 6628
+  },
+  {
+   "doc_id": "spaces--how-to--manage-cdn-cache",
+   "title": "How to Manage the DigitalOcean Spaces CDN Cache",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/manage-cdn-cache/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "022595639f22331f3607ac6f31f736f7f65642c721ef7f7580bcfb6da9f515bc",
+   "bytes": 16352
+  },
+  {
+   "doc_id": "spaces--how-to--migrate",
+   "title": "How to Migrate DigitalOcean Spaces Buckets Using Flexify.IO",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/migrate/",
+   "lastmod": "2026-11-17T00:00:00+00:00",
+   "sha256": "c9898a5723985cfd940720c70960b601ee71dcf57192307b670964d3cfaf4d85",
+   "bytes": 3434
+  },
+  {
+   "doc_id": "spaces--how-to--set-file-listing-permissions",
+   "title": "How to Set File Listing Permissions",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/set-file-listing-permissions/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "51698378b7d965b418e9263a588ed9dfeda11e04f6d980257560557f12e5cfbd",
+   "bytes": 5435
+  },
+  {
+   "doc_id": "spaces--how-to--set-file-metadata",
+   "title": "How to Set File Metadata",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/set-file-metadata/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "31f6987ceb51104573fd382f42f22653a36eff93cd068375b4103e8d5901cee9",
+   "bytes": 6257
+  },
+  {
+   "doc_id": "spaces--how-to--set-file-permissions",
+   "title": "How to Share Links to Files",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/set-file-permissions/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "cd5b51850aab559b49fdcde81e50f06510f6e7afc964b202a53e493f378c8b20",
+   "bytes": 6083
+  },
+  {
+   "doc_id": "spaces--how-to--transfer-between-regions",
+   "title": "How to Transfer DigitalOcean Spaces Buckets Between Regions Using rclone",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/transfer-between-regions/",
+   "lastmod": "2026-11-18T00:00:00+00:00",
+   "sha256": "3b8421d197a2542ca9c3d2845c49e23ba691136e60d48e7efb045b03e56860c7",
+   "bytes": 6103
+  },
+  {
+   "doc_id": "spaces--how-to--use-folders",
+   "title": "How to Organize Files in Folders",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/how-to/use-folders/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "fc905439b644bb0de8e57ce575eaca06ba77dd98f05525625e055fa8bc22a257",
+   "bytes": 11671
+  },
+  {
+   "doc_id": "spaces--reference",
+   "title": "Spaces Reference",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/",
+   "lastmod": "2026-11-19T00:00:00+00:00",
+   "sha256": "521166fa10c964ed3f4e1f07f246b550ca134716f873a7fd6d2169958bafed4c",
+   "bytes": 3251
+  },
+  {
+   "doc_id": "spaces--reference--aws-sdks",
+   "title": "Use DigitalOcean Spaces with AWS S3 SDKs",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/aws-sdks/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "54b4487f3832a5a8e51fcc1ceea75246ec6ac688419c3d71c3140ccf2b6cf061",
+   "bytes": 10428
+  },
+  {
+   "doc_id": "spaces--reference--cyberduck",
+   "title": "Using Cyberduck 6.2.x for Windows and macOS with DigitalOcean Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/cyberduck/",
+   "lastmod": "2026-09-23T00:00:00+00:00",
+   "sha256": "9e3296f82c5ec5530a1a61a5eb2f292c9667d8d7322eac35d24d9d87ceb017f4",
+   "bytes": 3774
+  },
+  {
+   "doc_id": "spaces--reference--s3-compatibility",
+   "title": "Spaces S3 Compatibility",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/s3-compatibility/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "0a7047b76c7c1c51319e3520d1fab32e9f1ca552b873dfeffe14745cc1c20b89",
+   "bytes": 5135
+  },
+  {
+   "doc_id": "spaces--reference--s3cmd-usage",
+   "title": "Examples of s3cmd 2.x Usage with DigitalOcean Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/s3cmd-usage/",
+   "lastmod": "2026-11-17T00:00:00+00:00",
+   "sha256": "5adcadba1a83917d929b8c9d16bda38d56fffec9f60df9bccf9def80ceb1058f",
+   "bytes": 7717
+  },
+  {
+   "doc_id": "spaces--reference--s3cmd",
+   "title": "Set Up s3cmd 2.x with DigitalOcean Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/s3cmd/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "00d09933b27cd67ffa5efe4745784b3e9916b09d1a25ff930ba3310e6dfae273",
+   "bytes": 10759
+  },
+  {
+   "doc_id": "spaces--reference--terraform-backend",
+   "title": "Configure DigitalOcean Spaces as a Terraform Remote State Backend",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/terraform-backend/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "e8f715bf07423892ef29485bccaa246e183bcfffdc55d059ad6230fdaa488bb3",
+   "bytes": 5688
+  },
+  {
+   "doc_id": "spaces--reference--transmit4",
+   "title": "Use Transmit 4 for macOS with DigitalOcean Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/transmit4/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "6f1da36e9ba958d311c27307d1265e16456763da99c32d9fabdebc7a480bc6bc",
+   "bytes": 3687
+  },
+  {
+   "doc_id": "spaces--reference--transmit5",
+   "title": "Use Transmit 5 for macOS with DigitalOcean Spaces",
+   "product": "Spaces Object Storage",
+   "url": "https://docs.digitalocean.com/products/spaces/reference/transmit5/",
+   "lastmod": "2026-06-22T00:00:00+00:00",
+   "sha256": "6f2a2a6847e902d2a92ff526654a63c3378adb1542171b966deac5dcb9de1475",
+   "bytes": 4106
+  },
+  {
+   "doc_id": "volumes",
+   "title": "Volumes Block Storage",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/",
+   "lastmod": "2025-12-22T00:00:00+00:00",
+   "sha256": "eed5befd0b4dcdc6fd5bf71ead014b23b8d6b45bdaf9d1f1cf194853a2f5edd4",
+   "bytes": 4680
+  },
+  {
+   "doc_id": "volumes--details",
+   "title": "Volume Details",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/details/",
+   "lastmod": "2025-11-14T00:00:00+00:00",
+   "sha256": "19a443871c151341b4be29964a73d7275e1e7cb21a3cd00c36680c13c51d327f",
+   "bytes": 1545
+  },
+  {
+   "doc_id": "volumes--details--availability",
+   "title": "Volume Availability",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/details/availability/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "ae1ed2474f2f36e592b426ea9c1f8392757d9190751c6b9ce6c89a36c8ca608e",
+   "bytes": 1597
+  },
+  {
+   "doc_id": "volumes--details--features",
+   "title": "Volume Features",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/details/features/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "543ad913fba836c15150ea7ac3bf9e180283e2ef9f74d83b396e0c7706b3245f",
+   "bytes": 5615
+  },
+  {
+   "doc_id": "volumes--details--limits",
+   "title": "Volume Limits",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/details/limits/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "283f9ebd2b7a8aa03b2b25beebdbbdc8e9d379449ca7aa32687885f81bb6c6b7",
+   "bytes": 2925
+  },
+  {
+   "doc_id": "volumes--details--naming-conventions",
+   "title": "Naming Conventions for DigitalOcean Volumes Block Storage",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/details/naming-conventions/",
+   "lastmod": "2026-02-27T00:00:00+00:00",
+   "sha256": "bcc6eea07d6635e4ed2776180b2165448f214baaca4196083a511ab7fd54bcf9",
+   "bytes": 4176
+  },
+  {
+   "doc_id": "volumes--details--pricing",
+   "title": "Volume Pricing",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/details/pricing/",
+   "lastmod": "2026-11-11T00:00:00+00:00",
+   "sha256": "1c1ff4120b2070e00bd70a899d69722b1f99e7f9a13c8a9c5eec87ea704b2cf8",
+   "bytes": 924
+  },
+  {
+   "doc_id": "volumes--getting-started",
+   "title": "Getting Started with Volumes",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/getting-started/",
+   "lastmod": "2025-11-14T00:00:00+00:00",
+   "sha256": "70c16c67e7c0018156907863562429ab09f6f77bac9049afbea9bafb89590dfc",
+   "bytes": 627
+  },
+  {
+   "doc_id": "volumes--getting-started--quickstart",
+   "title": "Volume Quickstart",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/getting-started/quickstart/",
+   "lastmod": "2026-11-24T00:00:00+00:00",
+   "sha256": "a7d8d726578d66c76a184131abe001155f14deca5867b557de305ab23e3b1ff6",
+   "bytes": 5492
+  },
+  {
+   "doc_id": "volumes--how-to",
+   "title": "Volume How-Tos",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/",
+   "lastmod": "2025-11-14T00:00:00+00:00",
+   "sha256": "add65fd8e66b3c5dfbfd5765a5b58e020f9c9b7902304b895db9b792feacb753",
+   "bytes": 2042
+  },
+  {
+   "doc_id": "volumes--how-to--create-high-performance-volumes",
+   "title": "How to Create High Performance Block Storage Volumes",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/create-high-performance-volumes/",
+   "lastmod": "2026-11-12T00:00:00+00:00",
+   "sha256": "be228ed34c42fc2d435846e7bdf6f2cda29ba9c42d5cf741a7b726cd8bf8d211",
+   "bytes": 9481
+  },
+  {
+   "doc_id": "volumes--how-to--create",
+   "title": "How to Create and Set Up Volumes for Use with Droplets",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/create/",
+   "lastmod": "2026-12-04T00:00:00+00:00",
+   "sha256": "27d930ae3529832c8d5e4c9e9d15128a891501e8a3b0b368e68cbb6033d89e4d",
+   "bytes": 11547
+  },
+  {
+   "doc_id": "volumes--how-to--delete-detach",
+   "title": "How to Detach and Delete Volumes",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/delete-detach/",
+   "lastmod": "2026-11-24T00:00:00+00:00",
+   "sha256": "38d0a9c2b631f109278b9b6a092f2cfd960b7d1cbbcfeb2b61fe2007f75ad524",
+   "bytes": 10214
+  },
+  {
+   "doc_id": "volumes--how-to--expand-partitions",
+   "title": "How to Expand Partitions After Resizing a Volume",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/expand-partitions/",
+   "lastmod": "2026-11-24T00:00:00+00:00",
+   "sha256": "4fa71553965b1cff7053787244ee6cb64c0bad528206eee0b9d628275d9c3568",
+   "bytes": 9594
+  },
+  {
+   "doc_id": "volumes--how-to--increase-size",
+   "title": "How to Increase the Size of DigitalOcean Volumes Block Storage",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/increase-size/",
+   "lastmod": "2026-11-24T00:00:00+00:00",
+   "sha256": "9b6b3c41847d23ad7c19bd27c540f21241da2490b3f93211661e003f4d900967",
+   "bytes": 9863
+  },
+  {
+   "doc_id": "volumes--how-to--mount-unmount",
+   "title": "How to Mount and Unmount Volumes",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/mount-unmount/",
+   "lastmod": "2026-02-27T00:00:00+00:00",
+   "sha256": "dd50273d63a95ed09a892852911d948a4ff4b03c4be8cb0926c47f205ec7e657",
+   "bytes": 7586
+  },
+  {
+   "doc_id": "volumes--how-to--partition",
+   "title": "How to Create Partitions on DigitalOcean Volumes Block Storage",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/how-to/partition/",
+   "lastmod": "2026-02-27T00:00:00+00:00",
+   "sha256": "d881e465b8f3cf6c38a908a5edac5867d363e865f2533480e54fcbf48f45c19d",
+   "bytes": 8312
+  },
+  {
+   "doc_id": "volumes--reference",
+   "title": "Volumes Reference",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/reference/",
+   "lastmod": "2026-11-19T00:00:00+00:00",
+   "sha256": "2949f7414e07a91e8ac6a87c67cdab729ca638d673bd39f0137aa42f1c11fa37",
+   "bytes": 2089
+  },
+  {
+   "doc_id": "volumes--support",
+   "title": "Volumes Support",
+   "product": "Volumes Block Storage",
+   "url": "https://docs.digitalocean.com/products/volumes/support/",
+   "lastmod": "2025-11-14T00:00:00+00:00",
+   "sha256": "18ec2b7c2a276401dae901c62a85cb595135e9164727d1d71d8248ee92e447ab",
+   "bytes": 1303
+  }
+ ]
+}

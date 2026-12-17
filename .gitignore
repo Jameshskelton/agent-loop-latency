@@ -1,0 +1,25 @@
+internal/
+.env
+*.env
+__pycache__/
+workloads/w2/corpus/docs/
+
+# Kept out of the public repo (2026-12-17): host addresses, edge addresses or local paths
+data/droplet_archive/
+data/main_logs/
+notes/verification.md
+data/checkpoint1/
+data/cp2_check/
+data/w1_editcheck/
+data/w1_medium/
+data/w1_turncheck/
+data/w2_cap20k_check/
+data/w2_smoke/
+data/w2_smoke_r2/
+data/w3_smoke/
+data/w3_smoke_medium/
+.DS_Store
+.venv/
+
+# Contains fetched docs page text (licence unconfirmed, like workloads/w2/corpus/docs/)
+data/recordings/W2/

@@ -1,0 +1,134 @@
+{
+  "C_qwen": {
+    "model_id": "qwen3.8-max",
+    "reasoning_effort": "none",
+    "tasks_finished": "10/10",
+    "tool_calls": 20,
+    "valid_rate": 1.0,
+    "expected_tools_called": 10,
+    "expected_facts_in_answer": 10,
+    "PASS": true,
+    "tasks": [
+      {
+        "task_id": "smoke-01",
+        "turns": 2,
+        "stop": "final_answer",
+        "valid": 1,
+        "invalid": 0,
+        "total_ms": 1822,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Order A-1042 has been shipped via UPS and is on its way to you."
+      },
+      {
+        "task_id": "smoke-02",
+        "turns": 2,
+        "stop": "final_answer",
+        "valid": 1,
+        "invalid": 0,
+        "total_ms": 1631,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Unfortunately, SKU-3 is currently out of stock. Please check back later or let me know if you'd like help with an alternative."
+      },
+      {
+        "task_id": "smoke-03",
+        "turns": 4,
+        "stop": "final_answer",
+        "valid": 3,
+        "invalid": 0,
+        "total_ms": 3721,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "You have one order, A-1043 (total $19.50), and it's currently in processing status."
+      },
+      {
+        "task_id": "smoke-04",
+        "turns": 3,
+        "stop": "final_answer",
+        "valid": 2,
+        "invalid": 0,
+        "total_ms": 3428,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Done \u2014 a $59 refund has been issued for order A-1042 (refund ID R-A-1042). You should see it on your original payment method within a few business days."
+      },
+      {
+        "task_id": "smoke-05",
+        "turns": 2,
+        "stop": "final_answer",
+        "valid": 1,
+        "invalid": 0,
+        "total_ms": 1408,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Unfortunately, order A-1043 is still in \"processing\" status, so it can't be refunded yet \u2014 only shipped or delivered orders are eligible. Once it ships, just le"
+      },
+      {
+        "task_id": "smoke-06",
+        "turns": 2,
+        "stop": "final_answer",
+        "valid": 1,
+        "invalid": 0,
+        "total_ms": 1773,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Order A-1044 is being delivered by FedEx, and it has already arrived \u2014 the status shows as delivered."
+      },
+      {
+        "task_id": "smoke-07",
+        "turns": 5,
+        "stop": "final_answer",
+        "valid": 4,
+        "invalid": 0,
+        "total_ms": 4215,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Yes \u2014 the item from your order (SKU-9) is back in stock, with 5 units currently available."
+      },
+      {
+        "task_id": "smoke-08",
+        "turns": 2,
+        "stop": "final_answer",
+        "valid": 1,
+        "invalid": 0,
+        "total_ms": 1686,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "I'm sorry, but I couldn't find an order with ID Z-9999 in our system. Could you double-check the order number on your confirmation email and try again?"
+      },
+      {
+        "task_id": "smoke-09",
+        "turns": 4,
+        "stop": "final_answer",
+        "valid": 4,
+        "invalid": 0,
+        "total_ms": 4590,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "Hi Ana! Your account has two orders: A-1042 is shipped (via UPS), and A-1045 is cancelled."
+      },
+      {
+        "task_id": "smoke-10",
+        "turns": 3,
+        "stop": "final_answer",
+        "valid": 2,
+        "invalid": 0,
+        "total_ms": 3162,
+        "expected_tools_called": true,
+        "expected_facts_in_answer": true,
+        "errors": [],
+        "answer": "I've issued a refund for order A-1044. Note that the order total was only $120, so I refunded the full $120 rather than $500 \u2014 the refund (R-A-1044) has been is"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+# Run settings shared by every cell. Pinned values; change only with owner approval (design section 0).
+W1:
+  max_turns: 50                     # design target 15-40 turns; 50 leaves headroom, hitting it logs stop_reason=max_turns
+  system_prompt: workloads/w1/system_prompt.txt
+  sandbox:
+    size: mars-2vcpu-4gb            # V6
+    region: ric1                    # Harness Runtime is RIC1-only
+    egress: none                    # tasks need no internet; keeps runs identical
+    idle_timeout: 15m               # platform default
+    command_timeout_s: 120          # run_command; API clamps at 240
+  repo_reset: per_task              # fresh repo upload before each task run (not timed)
+W2:
+  max_turns: 20                     # design target 4-12 turns; hitting 20 logs stop_reason=max_turns
+  tool_result_max_chars: 20000      # owner decision 2026-12-10: W2-only override of models.yaml's 8000.
+                                    # Smoke run 2 (untruncated): k=10 search max 18,617 chars; 231/245 corpus docs <= 20,000.
+                                    # Worst case 20 turns x 20,000 chars ~ 100K tokens, inside gpt-oss's 128K.
+  system_prompt: workloads/w2/system_prompt.txt
+  corpus: workloads/w2/corpus/manifest.json   # 245 public DO docs pages, snapshot 2026-12-10
+  kb:
+    name: alp-w2-docs
+    region: ric1                    # co-located region; KBs exist in TOR1/ATL1/RIC1 (V8)
+    embeddings_model: Bge M3        # $0.02 / 1M tokens; 8192-token window
+    chunking_algorithm: CHUNKING_ALGORITHM_SECTION_BASED
+    max_chunk_size: 500
+    reranking: false
+    tags: [alp-w2]
+    opensearch: created by the KB API (smallest size that fits); id kept in internal/w2/kb.json
+  retrieve:
+    endpoint: https://kbaas.do-ai.run/v1/<kb-uuid>/retrieve
+    alpha: 0.5                      # docs recommend 0.5-0.7 for hybrid search
+    k_default: 5
+    k_max: 10                       # model-supplied k is clamped to 1..10
+  fetch: served from the corpus snapshot by the RIC1 HTTP service (GET /v1/docs/<doc_id>), no injected latency
+W3:
+  max_turns: 12                     # design target 3-6 turns; hitting 12 logs stop_reason=max_turns
+  system_prompt: workloads/w3/system_prompt.txt
+  mock_api:
+    latency: lognormal
+    median_ms: 150                  # design default; sweep S4 overrides per request
+    sigma: 0.5
+    latency_key: "<task_id>:r<repeat>:<call_index>"   # same delays for the same task in every cell
+  server_placement: colocated region (RIC1 Droplet); local for development only
+baseline_rtt:
+  probes: 20                        # design section 3
+  drift_flag: 0.20

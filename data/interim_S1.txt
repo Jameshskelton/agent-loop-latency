@@ -1,0 +1,30 @@
+slots: ['S1']; runs with turn errors excluded: 9
+
+RQ1  share of total task time (Mode A, colocated, cache_on; sum over runs)
+            n network_est server_ttft   reasoning      decode stream_tail   tool_exec       other  median s
+  W3 M1    7        0.1%       14.8%       52.0%       27.5%        2.5%        3.1%        0.0%      10.8
+  W3 M2    7        0.3%       50.5%        0.0%       33.7%        5.4%       10.0%        0.1%       5.6
+  W2 M1    7        0.1%       11.9%       64.6%       16.9%        3.0%        3.6%        0.0%      10.8
+  W2 M2    7        0.2%       34.4%        0.0%       46.9%        3.8%       14.7%        0.1%       5.2
+  W1 M1    6        0.0%        4.5%       74.1%       18.0%        1.8%        1.6%        0.0%     376.2
+  W1 M2    3        0.1%       20.3%        0.0%       66.1%        3.4%       10.1%        0.0%     104.3
+
+H1  W1 cache_off replays: turns where server_ttft_est > generation_ms (rule needs n>=10 per index)
+  M1: t1: median -573 ms (n=4)  t2: median -279 ms (n=4)  t4: median -353 ms (n=4)  t8: median -14687 ms (n=4)  t12: median -7877 ms (n=4)  t16: median -10228 ms (n=4)  t24: median -24198 ms (n=4)  t25: median -865 ms (n=1)  t26: median -2815 ms (n=1)  t37: median -2848 ms (n=1)  t50: median -9173 ms (n=1)
+  M2: t1: median +475 ms (n=2)  t2: median +376 ms (n=2)  t4: median +595 ms (n=2)  t8: median +784 ms (n=2)  t12: median +319 ms (n=2)  t16: median -2242 ms (n=2)  t24: median -48 ms (n=2)  t25: median +444 ms (n=1)  t37: median +635 ms (n=1)
+
+H2  W1 replays, matched sampled turns (turn>1): ttft cache_on vs cache_off (no fit; indicative only)
+  M1: n=28 turns from 4 tasks; sum server_ttft_est cut 33.8%
+  M2: n=14 turns from 2 tasks; sum server_ttft_est cut 18.1%
+
+H3  W1 (tool_exec + turns x network_est) / task_total, Mode A colocated cache_on (threshold 10%)
+  M1: median 1.8% (range 1.0%-4.1%, n=6)
+  M2: median 8.0% (range 7.4%-14.1%, n=3)
+
+H4  0.5 x generation_ms / task_total, Mode A colocated cache_on (threshold 25%, needs 2 of 3 workloads)
+  M1: W3 37.1% (n=7), W2 40.6% (n=7), W1 44.9% (n=6)
+  M2: W3 15.3% (n=7), W2 25.2% (n=7), W1 33.0% (n=3)
+
+H5  (median task_total remote - colocated) / median turns colocated, same tasks (rep1 block vs remote block)
+  M1: W3 +275 ms/turn (n=4 tasks), W2 +4001 ms/turn (n=4 tasks), W1 +264 ms/turn (n=4 tasks)
+  M2: W3 +100 ms/turn (n=4 tasks), W2 +602 ms/turn (n=4 tasks), W1 +638 ms/turn (n=3 tasks)

@@ -1,0 +1,51 @@
+# Pinned model configuration. Do not change mid-experiment (design section 0).
+# Values marked "measured" come from Phase 0 live checks; Phase 0 verification notes are not published.
+# Smoke test passed for both M1 and M2 (2026-12-10).
+
+endpoint:
+  base_url: https://inference.do-ai.run/v1   # V1; Cloudflare-fronted, region not selectable (V4)
+  api: chat_completions
+  auth_env: MODEL_ACCESS_KEY                  # never written to disk by the harness
+
+defaults:
+  stream: true
+  stream_options: {include_usage: true}
+  temperature: 0
+  top_p: 1                                    # kimi-k2.6 rejects anything but 0.95
+  max_completion_tokens: 4096                 # pinned 2026-12-10: gpt-oss-120b's max output; same for all models (includes reasoning)
+  tool_result_max_chars: 8000                 # pinned 2026-12-10: ~2,000 tokens (≈4 chars/token); keeps 40 turns inside gpt-oss's 128K.
+                                              # Longer results are cut to the first 8,000 chars plus a marker; the turn is flagged tool_result_truncated.
+
+cache_policy:                                 # design s5, verified V3
+  cache_on: {prompt_cache_key: per_task_run}
+  cache_off: {prompt_cache_key: per_request}
+  fallback_nonce: false                       # not needed: per-request key gave 0 cached tokens 18/18
+
+models:
+  M1:
+    id: openai-gpt-oss-120b
+    reasoning_effort: medium                  # owner decision 2026-12-10 (was low): at low it claimed refunds without calling the tool (W3: 1/13 vs 13/13 at medium). "none" is rejected (HTTP 400)
+    context_length: 128000                    # from /v1/models
+    max_output_tokens: 4096                   # from /v1/models
+    cache_block_tokens: 64                    # measured
+    cached_tokens_field: usage.cache_read_input_tokens   # prompt_tokens_details absent
+    dedicated_available: true                 # V9, enables sweep S3
+    pricing_usd_per_1m: {input: 0.10, cached_input: null, output: 0.70}  # V11; cached rate not published
+  M2:
+    id: qwen3.8-max                           # replaced glm-5.2 on 2026-12-10 (owner decision): glm-5.2 had bursts of HTTP 529
+    reasoning_effort: none                    # accepted; 0 reasoning tokens reported
+    context_length: 1000000                   # from /v1/models
+    max_output_tokens: 1000000                # from /v1/models
+    cache_block_tokens: 64                    # measured (all cached counts multiples of 64)
+    cached_tokens_field: usage.cache_read_input_tokens   # prompt_tokens_details.cached_tokens also present and equal
+    dedicated_available: false                # V9: not listed; S3 uses M1 only
+    pricing_usd_per_1m: {input: 2.00, cached_input: 0.20, output: 6.00}  # V11
+  # Former M2, kept for the record: glm-5.2, effort none, 64-token blocks, $1.40/$0.21/$4.40.
+
+fallbacks:                                    # used only if a primary fails the smoke test
+  M1: glm-5.3-flash
+  M2: null                                    # qwen3.8-max promoted; kimi-k2.6 needs top_p 0.95 (conflicts with pin)
+
+pricing_source:
+  url: https://docs.digitalocean.com/products/inference/details/pricing/
+  checked: 2026-12-10

@@ -1,0 +1,14 @@
+# PINNED 2026-12-10 (user decision). Placement factor for Droplet-hosted runs.
+# Evidence: Phase 0 V4 multi-region probe (2026-12-10; notes not published).
+# Inside DO, inference.do-ai.run resolves to a private in-region gateway (10.x.15.254);
+# the serving region behind it can't be selected or observed.
+status: pinned
+pinned_on: 2026-12-10
+placements:
+  colocated:
+    region: ric1
+    rationale: only region with Harness Runtime and Action Gateway; 1-token TTFT p50 437 ms gpt-oss / 542 ms glm (best region 368 / 503)
+  remote:
+    region: sfo3
+    rationale: slowest probed region; 1-token TTFT p50 591 ms gpt-oss / 664 ms glm
+droplet_size: s-2vcpu-4gb-intel   # owner decision 2026-12-11: s-1vcpu-1gb not offered in RIC1; 2 vCPU so orchestrator and mock/docs server do not contend. $28/mo, $0.04167/h; also offered in SFO3

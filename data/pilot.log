@@ -1,0 +1,276 @@
+baseline (start)...
+A w3-01 M1 cache_on: stop=final_answer turns=4 calls=3/0 total=5.5s pass=True
+A w3-01 M1 cache_off: stop=final_answer turns=4 calls=3/0 total=7.2s pass=True
+A w3-01 M2 cache_on: stop=final_answer turns=3 calls=2/0 total=3.2s pass=True
+A w3-02 M1 cache_on: stop=final_answer turns=5 calls=4/0 total=10.6s pass=True
+A w3-02 M1 cache_off: stop=final_answer turns=5 calls=4/0 total=9.8s pass=True
+A w3-02 M2 cache_on: stop=final_answer turns=4 calls=3/0 total=7.2s pass=True
+A w3-03 M1 cache_on: stop=final_answer turns=3 calls=2/0 total=5.4s pass=True
+A w3-03 M1 cache_off: stop=final_answer turns=3 calls=2/0 total=5.3s pass=True
+A w3-03 M2 cache_on: stop=final_answer turns=3 calls=2/0 total=3.5s pass=True
+A w3-04 M1 cache_on: stop=final_answer turns=4 calls=3/0 total=8.9s pass=True
+A w3-04 M1 cache_off: stop=final_answer turns=4 calls=3/0 total=10.5s pass=True
+A w3-04 M2 cache_on: stop=final_answer turns=3 calls=2/0 total=5.9s pass=True
+A w3-05 M1 cache_on: stop=final_answer turns=5 calls=4/0 total=11.6s pass=True
+A w3-05 M1 cache_off: stop=final_answer turns=5 calls=4/0 total=11.0s pass=True
+A w3-05 M2 cache_on: stop=final_answer turns=4 calls=3/0 total=7.3s pass=True
+A w3-06 M1 cache_on: stop=final_answer turns=3 calls=2/0 total=5.2s pass=True
+A w3-06 M1 cache_off: stop=final_answer turns=3 calls=2/0 total=5.3s pass=True
+A w3-06 M2 cache_on: stop=final_answer turns=3 calls=2/0 total=3.5s pass=True
+A w3-07 M1 cache_on: stop=final_answer turns=4 calls=3/0 total=7.4s pass=True
+A w3-07 M1 cache_off: stop=final_answer turns=4 calls=3/0 total=6.1s pass=True
+A w3-07 M2 cache_on: stop=final_answer turns=4 calls=3/0 total=5.6s pass=True
+A w3-08 M1 cache_on: stop=final_answer turns=2 calls=1/0 total=3.3s pass=True
+A w3-08 M1 cache_off: stop=final_answer turns=2 calls=1/0 total=3.4s pass=True
+A w3-08 M2 cache_on: stop=final_answer turns=2 calls=2/0 total=3.7s pass=True
+A w3-09 M1 cache_on: stop=final_answer turns=3 calls=2/0 total=3.5s pass=True
+A w3-09 M1 cache_off: stop=final_answer turns=3 calls=2/0 total=3.1s pass=True
+A w3-09 M2 cache_on: stop=final_answer turns=4 calls=4/0 total=6.5s pass=True
+A w3-10 M1 cache_on: stop=final_answer turns=5 calls=4/0 total=7.8s pass=True
+A w3-10 M1 cache_off: stop=final_answer turns=5 calls=4/0 total=8.5s pass=True
+A w3-10 M2 cache_on: stop=final_answer turns=4 calls=3/0 total=5.3s pass=True
+B w3-01 M1 cache_on: turns=4 errors=0
+B w3-01 M1 cache_off: turns=4 errors=0
+B w3-01 M2 cache_on: turns=4 errors=0
+B w3-01 M2 cache_off: turns=4 errors=0
+B w3-02 M1 cache_on: turns=5 errors=0
+B w3-02 M1 cache_off: turns=5 errors=0
+B w3-02 M2 cache_on: turns=5 errors=0
+B w3-02 M2 cache_off: turns=5 errors=0
+B w3-03 M1 cache_on: turns=3 errors=0
+B w3-03 M1 cache_off: turns=3 errors=0
+B w3-03 M2 cache_on: turns=3 errors=0
+B w3-03 M2 cache_off: turns=3 errors=0
+B w3-04 M1 cache_on: turns=4 errors=0
+B w3-04 M1 cache_off: turns=4 errors=0
+B w3-04 M2 cache_on: turns=4 errors=0
+B w3-04 M2 cache_off: turns=4 errors=0
+B w3-05 M1 cache_on: turns=5 errors=0
+B w3-05 M1 cache_off: turns=5 errors=0
+B w3-05 M2 cache_on: turns=5 errors=0
+B w3-05 M2 cache_off: turns=5 errors=0
+B w3-06 M1 cache_on: turns=3 errors=0
+B w3-06 M1 cache_off: turns=3 errors=0
+B w3-06 M2 cache_on: turns=3 errors=0
+B w3-06 M2 cache_off: turns=3 errors=0
+B w3-07 M1 cache_on: turns=4 errors=0
+B w3-07 M1 cache_off: turns=4 errors=0
+B w3-07 M2 cache_on: turns=4 errors=0
+B w3-07 M2 cache_off: turns=4 errors=0
+B w3-08 M1 cache_on: turns=2 errors=0
+B w3-08 M1 cache_off: turns=2 errors=0
+B w3-08 M2 cache_on: turns=2 errors=0
+B w3-08 M2 cache_off: turns=2 errors=0
+B w3-09 M1 cache_on: turns=3 errors=0
+B w3-09 M1 cache_off: turns=3 errors=0
+B w3-09 M2 cache_on: turns=3 errors=0
+B w3-09 M2 cache_off: turns=3 errors=0
+B w3-10 M1 cache_on: turns=5 errors=0
+B w3-10 M1 cache_off: turns=5 errors=0
+B w3-10 M2 cache_on: turns=5 errors=0
+B w3-10 M2 cache_off: turns=5 errors=0
+baseline (end)...
+baseline (start)...
+A w2-01 M1 cache_on: stop=final_answer turns=4 calls=3/0 total=21.7s pass=True
+A w2-01 M1 cache_off: stop=final_answer turns=6 calls=5/0 total=31.4s pass=True
+A w2-01 M2 cache_on: stop=final_answer turns=2 calls=1/0 total=6.2s pass=True
+A w2-02 M1 cache_on: stop=final_answer turns=3 calls=2/0 total=18.9s pass=True
+A w2-02 M1 cache_off: stop=final_answer turns=6 calls=5/0 total=33.9s pass=True
+A w2-02 M2 cache_on: stop=final_answer turns=2 calls=2/0 total=5.8s pass=True
+A w2-03 M1 cache_on: stop=final_answer turns=3 calls=2/0 total=12.9s pass=True
+A w2-03 M1 cache_off: stop=final_answer turns=4 calls=3/0 total=17.2s pass=True
+A w2-03 M2 cache_on: stop=final_answer turns=2 calls=2/0 total=5.8s pass=True
+A w2-04 M1 cache_on: stop=final_answer turns=2 calls=1/0 total=7.1s pass=True
+A w2-04 M1 cache_off: stop=final_answer turns=3 calls=2/0 total=9.8s pass=True
+A w2-04 M2 cache_on: stop=final_answer turns=2 calls=2/0 total=3.9s pass=True
+A w2-05 M1 cache_on: stop=final_answer turns=5 calls=4/0 total=13.3s pass=True
+A w2-05 M1 cache_off: stop=final_answer turns=5 calls=4/0 total=14.6s pass=True
+A w2-05 M2 cache_on: stop=final_answer turns=3 calls=3/0 total=5.2s pass=True
+B w2-01 M1 cache_on: turns=4 errors=0
+B w2-01 M1 cache_off: turns=4 errors=0
+B w2-01 M2 cache_on: turns=4 errors=0
+B w2-01 M2 cache_off: turns=4 errors=0
+B w2-02 M1 cache_on: turns=3 errors=0
+B w2-02 M1 cache_off: turns=3 errors=0
+B w2-02 M2 cache_on: turns=3 errors=0
+B w2-02 M2 cache_off: turns=3 errors=0
+B w2-03 M1 cache_on: turns=3 errors=0
+B w2-03 M1 cache_off: turns=3 errors=0
+B w2-03 M2 cache_on: turns=3 errors=0
+B w2-03 M2 cache_off: turns=3 errors=0
+B w2-04 M1 cache_on: turns=2 errors=0
+B w2-04 M1 cache_off: turns=2 errors=0
+B w2-04 M2 cache_on: turns=2 errors=0
+B w2-04 M2 cache_off: turns=2 errors=0
+B w2-05 M1 cache_on: turns=5 errors=0
+B w2-05 M1 cache_off: turns=5 errors=0
+B w2-05 M2 cache_on: turns=5 errors=0
+B w2-05 M2 cache_off: turns=5 errors=0
+baseline (end)...
+sandbox alp-w1-3b7d8867 ready in 2.6s (new environment configs: 1)
+baseline (start)...
+Mode A w1-01 M1 cache_on ...
+  stop=final_answer turns=36 total=181.9s valid=29 invalid=6 hidden_test_pass=True
+Mode A w1-01 M1 cache_off ...
+  stop=final_answer turns=26 total=186.4s valid=24 invalid=1 hidden_test_pass=True
+Mode A w1-01 M2 cache_on ...
+  stop=final_answer turns=23 total=80.9s valid=27 invalid=0 hidden_test_pass=True
+Mode A w1-02 M1 cache_on ...
+  stop=final_answer turns=26 total=95.8s valid=21 invalid=4 hidden_test_pass=True
+Mode A w1-02 M1 cache_off ...
+  stop=final_answer turns=29 total=119.9s valid=24 invalid=4 hidden_test_pass=True
+Mode A w1-02 M2 cache_on ...
+  stop=final_answer turns=18 total=101.1s valid=24 invalid=0 hidden_test_pass=True
+Mode A w1-03 M1 cache_on ...
+  stop=max_turns turns=50 total=335.7s valid=42 invalid=8 hidden_test_pass=False
+Mode A w1-03 M1 cache_off ...
+  stop=final_answer turns=25 total=135.8s valid=22 invalid=2 hidden_test_pass=True
+Mode A w1-03 M2 cache_on ...
+  stop=final_answer turns=19 total=66.3s valid=26 invalid=0 hidden_test_pass=True
+Mode A w1-04 M1 cache_on ...
+  stop=final_answer turns=41 total=302.0s valid=36 invalid=4 hidden_test_pass=True
+Mode A w1-04 M1 cache_off ...
+  stop=final_answer turns=48 total=297.6s valid=39 invalid=8 hidden_test_pass=True
+Mode A w1-04 M2 cache_on ...
+  stop=final_answer turns=30 total=176.7s valid=43 invalid=0 hidden_test_pass=True
+Mode A w1-05 M1 cache_on ...
+  stop=final_answer turns=26 total=251.7s valid=22 invalid=3 hidden_test_pass=False
+Mode A w1-05 M1 cache_off ...
+  stop=max_turns turns=50 total=432.4s valid=49 invalid=1 hidden_test_pass=True
+Mode A w1-05 M2 cache_on ...
+  stop=final_answer turns=26 total=103.7s valid=36 invalid=0 hidden_test_pass=True
+Mode A w1-06 M1 cache_on ...
+  stop=final_answer turns=49 total=363.9s valid=28 invalid=20 hidden_test_pass=True
+Mode A w1-06 M1 cache_off ...
+  stop=final_answer turns=28 total=153.4s valid=23 invalid=4 hidden_test_pass=True
+Mode A w1-06 M2 cache_on ...
+  stop=final_answer turns=21 total=88.6s valid=27 invalid=0 hidden_test_pass=True
+Mode A w1-07 M1 cache_on ...
+  stop=final_answer turns=36 total=303.7s valid=30 invalid=5 hidden_test_pass=False
+Mode A w1-07 M1 cache_off ...
+  stop=final_answer turns=50 total=379.3s valid=40 invalid=9 hidden_test_pass=False
+Mode A w1-07 M2 cache_on ...
+  stop=final_answer turns=43 total=168.4s valid=54 invalid=0 hidden_test_pass=False
+Mode A w1-08 M1 cache_on ...
+  stop=final_answer turns=46 total=331.0s valid=41 invalid=4 hidden_test_pass=False
+Mode A w1-08 M1 cache_off ...
+  stop=final_answer turns=40 total=234.8s valid=33 invalid=6 hidden_test_pass=False
+Mode A w1-08 M2 cache_on ...
+  stop=final_answer turns=37 total=127.2s valid=51 invalid=0 hidden_test_pass=False
+Mode A w1-09 M1 cache_on ...
+  stop=final_answer turns=46 total=304.9s valid=30 invalid=15 hidden_test_pass=False
+Mode A w1-09 M1 cache_off ...
+  stop=final_answer turns=37 total=277.8s valid=29 invalid=7 hidden_test_pass=False
+Mode A w1-09 M2 cache_on ...
+  stop=final_answer turns=32 total=118.0s valid=46 invalid=0 hidden_test_pass=False
+Mode A w1-10 M1 cache_on ...
+  stop=max_turns turns=50 total=625.1s valid=33 invalid=17 hidden_test_pass=False
+Mode A w1-10 M1 cache_off ...
+  stop=final_answer turns=42 total=351.5s valid=36 invalid=5 hidden_test_pass=False
+Mode A w1-10 M2 cache_on ...
+  stop=final_answer turns=30 total=135.8s valid=42 invalid=0 hidden_test_pass=False
+Mode B w1-01 M1 cache_on (source passed=True) ...
+  turns=36 errors=0 max_gap=0.804s matches_recording=18
+Mode B w1-01 M1 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.389s matches_recording=4
+Mode B w1-01 M2 cache_on (source passed=True) ...
+  turns=36 errors=0 max_gap=0.438s matches_recording=8
+Mode B w1-01 M2 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.118s matches_recording=2
+Mode B w1-02 M1 cache_on (source passed=True) ...
+  turns=26 errors=0 max_gap=0.503s matches_recording=13
+Mode B w1-02 M1 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.393s matches_recording=6
+Mode B w1-02 M2 cache_on (source passed=True) ...
+  turns=26 errors=0 max_gap=0.149s matches_recording=8
+Mode B w1-02 M2 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.319s matches_recording=1
+Mode B w1-03 M1 cache_on (source passed=False) ...
+  turns=50 errors=0 max_gap=1.063s matches_recording=24
+Mode B w1-03 M1 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.354s matches_recording=6
+Mode B w1-03 M2 cache_on (source passed=False) ...
+  turns=50 errors=0 max_gap=0.615s matches_recording=7
+Mode B w1-03 M2 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.098s matches_recording=2
+Mode B w1-04 M1 cache_on (source passed=True) ...
+  turns=41 errors=0 max_gap=1.505s matches_recording=23
+Mode B w1-04 M1 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.717s matches_recording=4
+Mode B w1-04 M2 cache_on (source passed=True) ...
+  turns=41 errors=0 max_gap=0.315s matches_recording=7
+Mode B w1-04 M2 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.312s matches_recording=2
+Mode B w1-05 M1 cache_on (source passed=False) ...
+  turns=26 errors=0 max_gap=1.466s matches_recording=13
+Mode B w1-05 M1 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.532s matches_recording=4
+Mode B w1-05 M2 cache_on (source passed=False) ...
+  turns=26 errors=0 max_gap=0.737s matches_recording=2
+Mode B w1-05 M2 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.087s matches_recording=2
+Mode B w1-06 M1 cache_on (source passed=True) ...
+  turns=49 errors=0 max_gap=0.541s matches_recording=31
+Mode B w1-06 M1 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.456s matches_recording=6
+Mode B w1-06 M2 cache_on (source passed=True) ...
+  turns=49 errors=0 max_gap=0.688s matches_recording=6
+Mode B w1-06 M2 cache_off (source passed=True) ...
+  turns=8 errors=0 max_gap=0.188s matches_recording=2
+Mode B w1-07 M1 cache_on (source passed=False) ...
+  turns=36 errors=0 max_gap=1.86s matches_recording=15
+Mode B w1-07 M1 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.454s matches_recording=6
+Mode B w1-07 M2 cache_on (source passed=False) ...
+  turns=36 errors=0 max_gap=0.434s matches_recording=5
+Mode B w1-07 M2 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.075s matches_recording=1
+Mode B w1-08 M1 cache_on (source passed=False) ...
+  turns=46 errors=0 max_gap=0.775s matches_recording=20
+Mode B w1-08 M1 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.521s matches_recording=6
+Mode B w1-08 M2 cache_on (source passed=False) ...
+  turns=46 errors=0 max_gap=0.681s matches_recording=7
+Mode B w1-08 M2 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.091s matches_recording=3
+Mode B w1-09 M1 cache_on (source passed=False) ...
+  turns=46 errors=0 max_gap=0.628s matches_recording=17
+Mode B w1-09 M1 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.333s matches_recording=7
+Mode B w1-09 M2 cache_on (source passed=False) ...
+  turns=46 errors=0 max_gap=0.634s matches_recording=9
+Mode B w1-09 M2 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.267s matches_recording=2
+Mode B w1-10 M1 cache_on (source passed=False) ...
+  turns=50 errors=0 max_gap=1.307s matches_recording=24
+Mode B w1-10 M1 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.405s matches_recording=5
+Mode B w1-10 M2 cache_on (source passed=False) ...
+  turns=50 errors=0 max_gap=0.198s matches_recording=6
+Mode B w1-10 M2 cache_off (source passed=False) ...
+  turns=8 errors=0 max_gap=0.2s matches_recording=2
+baseline (end)...
+sandbox alp-w1-3b7d8867 removed: True; configs deleted: 1
+W1 A M1 cache_off            $0.4227
+W1 A M1 cache_on             $0.4810
+W1 A M2 cache_on             $1.4774
+W1 B M1 cache_off            $0.0626
+W1 B M1 cache_on             $0.4877
+W1 B M2 cache_off            $1.0561
+W1 B M2 cache_on             $1.3660
+W2 A M1 cache_off            $0.0216
+W2 A M1 cache_on             $0.0107
+W2 A M2 cache_on             $0.0546
+W2 B M1 cache_off            $0.0100
+W2 B M1 cache_on             $0.0099
+W2 B M2 cache_off            $0.1773
+W2 B M2 cache_on             $0.1031
+W3 A M1 cache_off            $0.0047
+W3 A M1 cache_on             $0.0046
+W3 A M2 cache_on             $0.0418
+W3 B M1 cache_off            $0.0046
+W3 B M1 cache_on             $0.0048
+W3 B M2 cache_off            $0.0872
+W3 B M2 cache_on             $0.0430
+TOTAL $5.9313
+PILOT_DONE

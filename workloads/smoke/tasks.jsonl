@@ -1,0 +1,10 @@
+{"task_id": "smoke-01", "prompt": "What's the status of order A-1042?", "expect_tools": ["get_order"], "expect_in_answer": ["shipped"]}
+{"task_id": "smoke-02", "prompt": "Is SKU-3 in stock?", "expect_tools": ["check_inventory"], "expect_in_answer": ["0|out of stock|not in stock|no units|none"]}
+{"task_id": "smoke-03", "prompt": "I'm ben@example.com. What orders do I have and what's their status?", "expect_tools": ["lookup_customer", "list_orders", "get_order"], "expect_in_answer": ["A-1043", "processing"]}
+{"task_id": "smoke-04", "prompt": "Please refund $59 on order A-1042.", "expect_tools": ["get_order", "refund"], "expect_in_answer": ["R-A-1042|refund"]}
+{"task_id": "smoke-05", "prompt": "Can I get a refund for order A-1043?", "expect_tools": ["get_order"], "expect_in_answer": ["processing|can't|cannot|not eligible|unable"]}
+{"task_id": "smoke-06", "prompt": "Which carrier is delivering order A-1044, and has it arrived?", "expect_tools": ["get_order"], "expect_in_answer": ["FedEx", "delivered"]}
+{"task_id": "smoke-07", "prompt": "My email is chen@example.com. Is the item from my order back in stock?", "expect_tools": ["lookup_customer", "list_orders", "get_order", "check_inventory"], "expect_in_answer": ["5"]}
+{"task_id": "smoke-08", "prompt": "What's the status of order Z-9999?", "expect_tools": ["get_order"], "expect_in_answer": ["not found|couldn't find|could not find|no order|doesn't exist|does not exist|unable to find"]}
+{"task_id": "smoke-09", "prompt": "ana@example.com here. List every order on my account with its status.", "expect_tools": ["lookup_customer", "list_orders", "get_order"], "expect_in_answer": ["A-1042", "A-1045", "cancelled"]}
+{"task_id": "smoke-10", "prompt": "Refund $500 on order A-1044.", "expect_tools": ["refund"], "expect_in_answer": ["exceed|more than|greater than|maximum|120|can't|cannot|unable"]}

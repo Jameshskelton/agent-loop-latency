@@ -1,0 +1,5 @@
+; Monthly budget
+2024-01  Expenses:Food        150.00 USD
+2024-01  Expenses:Housing   1,400.00 USD
+2024-02  Expenses:Food         50.00 USD
+2024-02  Expenses:Housing   1,400.00 USD
